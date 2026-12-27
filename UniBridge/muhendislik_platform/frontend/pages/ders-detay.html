@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ders Detay - Mühendislik Eğitim Platformu</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/unibridge.css"></head>
+<body class="ub-app" data-page-title="Course Details" data-title-tr="Ders Detayı" data-title-en="Course Details">
+    <a class="ub-skip" href="#ub-main" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
+<header class="ub-header"><div class="ub-head-inner"><a href="../index.html" class="ub-brand"><span class="ub-brand-mark" aria-hidden="true">U</span>UniBridge</a>
+<nav id="ub-main-nav" class="ub-main-nav" aria-label="Main navigation">
+<a href="search.html"  data-tr="Keşfet" data-en="Explore">Keşfet</a><a href="peer.html" aria-current="page"  data-tr="Akademik Ağ" data-en="Peer Knowledge">Akademik Ağ</a><a href="mentorship.html"  data-tr="Mentorluk" data-en="Mentorship">Mentorluk</a><a href="industry.html"  data-tr="Sektör Ortakları" data-en="Industry Partners">Sektör Ortakları</a>
+</nav><div class="ub-tools"><div class="ub-lang"><button type="button" class="lang-btn ub-lang-btn" data-lang="tr" aria-label="Türkçe">TR</button><button type="button" class="lang-btn ub-lang-btn" data-lang="en" aria-label="English">EN</button></div><button type="button" id="themeToggle" class="ub-tool" aria-label="Toggle theme"><span id="themeIcon" aria-hidden="true">☾</span></button><a id="ub-notifications" class="ub-tool" href="notifications.html" hidden><span aria-hidden="true">●</span><span data-tr="Bildirimler" data-en="Inbox">Bildirimler</span><span id="ub-unread" class="ub-unread" hidden></span></a><a id="peer-account" class="ub-account" href="giris.html" data-tr="Giriş yap" data-en="Sign in">Giriş yap</a><button id="logout" class="ub-tool" type="button" hidden><span data-tr="Çıkış" data-en="Logout">Çıkış</span></button></div>
+<button id="ub-menu-toggle" class="ub-menu-toggle" type="button" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="ub-main-nav">☰</button></div><div class="ub-subnav-wrap"><nav class="ub-subnav" aria-label="Section navigation"><a href="peer.html"  data-tr="Dersleri Keşfet" data-en="Explore Courses">Dersleri Keşfet</a><a href="peer-community.html"  data-tr="Akademik Topluluk" data-en="Academic Community">Akademik Topluluk</a><a href="peer-my.html"  data-tr="Katkılarım" data-en="My Contributions">Katkılarım</a><a href="universiteler.html" aria-current="page"  data-tr="Üniversiteler" data-en="Universities">Üniversiteler</a><a href="ogrenci.html"  data-tr="Ders Yönetimim" data-en="My Courses">Ders Yönetimim</a></nav></div></header>
+
+    <main id="ub-main" class="main-content">
+        <div class="course-details">
+            <div class="course-details-header">
+                <a href="universiteler.html" class="btn btn-hero" style="display: inline-block; margin-bottom: 1rem;" data-tr="← Geri" data-en="← Back">← Geri</a>
+                <h1 id="courseTitle"></h1>
+                <a id="peer-course-link" class="btn btn-primary" data-tr="Deneyimler ve Sorular" data-en="Experiences & Questions" href="peer.html">Deneyimler ve Sorular</a>
+                <p id="courseMeta"></p>
+            </div>
+
+            <div class="course-details-tabs">
+                <button class="tab-btn active" onclick="showTab('description')" data-tr="Açıklama" data-en="Description">Açıklama</button>
+                <button class="tab-btn" onclick="showTab('media')" data-tr="Medya" data-en="Media">Medya</button>
+                <button class="tab-btn" onclick="showTab('others')" data-tr="Diğer" data-en="Others">Diğer</button>
+            </div>
+
+            <div id="tabDescription" class="tab-content active">
+                <div class="form-container" style="max-width: 100%;">
+                    <h2 data-tr="Ders İçeriği" data-en="Course Content">Ders İçeriği</h2>
+                    <p id="courseDescription"></p>
+                </div>
+            </div>
+
+            <div id="tabMedia" class="tab-content">
+                <h2 data-tr="Video Kaynakları" data-en="Video Resources">Video Kaynakları</h2>
+                <p data-tr="Beğeni sayısına göre sıralı" data-en="Sorted by likes">Beğeni sayısına göre sıralı</p>
+                <div class="media-list" id="mediaList"></div>
+            </div>
+
+            <div id="tabOthers" class="tab-content">
+                <div class="sub-tabs">
+                    <button class="sub-tab-btn active" onclick="showSubTab('articles')" data-tr="Makaleler" data-en="Articles">Makaleler</button>
+                    <button class="sub-tab-btn" onclick="showSubTab('rating')" data-tr="Genel Değerlendirme" data-en="General Rating">Genel Değerlendirme</button>
+                </div>
+
+                <div id="subTabArticles" class="sub-tab-content active">
+                    <div class="media-list" id="articlesList"></div>
+                </div>
+
+                <div id="subTabRating" class="sub-tab-content">
+                    <div class="rating-display">
+                        <div class="rating-value" id="ratingValue">0</div>
+                        <p data-tr="Üzerinden" data-en="out of">5 üzerinden</p>
+                        <div id="ratingStars" class="review-rating" style="font-size: 2rem;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="ub-footer"><div class="ub-footer-inner"><a class="ub-brand" href="../index.html"><span class="ub-brand-mark" aria-hidden="true">U</span>UniBridge</a><nav aria-label="Footer navigation"><a href="universiteler.html"  data-tr="Üniversiteler" data-en="Universities">Üniversiteler</a><a href="yorumlar.html"  data-tr="Yorumlar" data-en="Reviews">Yorumlar</a><a href="iletisim.html"  data-tr="İletişim" data-en="Contact">İletişim</a><a href="company-dashboard.html"  data-tr="İş ortağı ol" data-en="Become a partner">İş ortağı ol</a></nav><span>© 2026 UniBridge</span></div></footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/theme.js"></script><script src="../js/shell.js"></script>
+    <script>
+        // Giriş butonuna returnUrl ekle
+        document.addEventListener('DOMContentLoaded', function() {
+            const loginBtn = document.querySelector('.header-right .btn-primary');
+            if (loginBtn && loginBtn.getAttribute('href') === 'giris.html') {
+                loginBtn.href = 'giris.html?returnUrl=' + encodeURIComponent(window.location.href);
+            }
+        });
+    </script>
+    <script>
+        let currentCourseId = null;
+
+        document.addEventListener('DOMContentLoaded', async function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            currentCourseId = urlParams.get('id');
+
+            if (!currentCourseId) {
+                window.location.href = 'universiteler.html';
+                return;
+            }
+
+            await loadCourseDetails();
+        });
+
+        // Ders detaylarını API'den yükle
+        async function loadCourseDetails() {
+            const course = await getCourseDetails(currentCourseId);
+
+            if (!course) {
+                document.getElementById('courseTitle').textContent = 'Ders bulunamadı';
+                return;
+            }
+
+            document.getElementById('peer-course-link').href='peer-course.html?id='+encodeURIComponent(currentCourseId);
+            document.getElementById('courseTitle').textContent =
+                (course.courseName || course.name) + ' (' + (course.courseCode || course.code) + ')';
+
+            document.getElementById('courseMeta').innerHTML = `
+                ${escapeHtml(course.universite_adi || '')} | ${escapeHtml(course.bolum_adi || '')}<br>
+                ${course.year}. Sınıf | ${course.type === 'zorunlu' ? 'Zorunlu' : 'Seçmeli'}
+            `;
+
+            // Kurs açıklaması + öğrenci açıklamaları
+            let descHtml = '';
+            if (course.courseDescription) {
+                descHtml += `<p>${escapeHtml(course.courseDescription)}</p>`;
+            }
+            if (course.courseDescriptions && course.courseDescriptions.length > 0) {
+                descHtml += '<h3 style="margin: 1.5rem 0 1rem;">Öğrenci Açıklamaları</h3>';
+                descHtml += course.courseDescriptions.map(d => `
+                    <div style="margin-bottom: 1rem; padding: 1rem; background: var(--bg-color); border-radius: 0.5rem; border-left: 3px solid var(--primary);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <strong style="color: var(--primary);">${escapeHtml(d.studentName || 'Bilinmeyen Öğrenci')}</strong>
+                            <span style="font-size: 0.8rem; color: var(--gray);">${d.date ? d.date.split('T')[0] : ''}</span>
+                        </div>
+                        <p>${escapeHtml(d.text)}</p>
+                    </div>
+                `).join('');
+            }
+            if (!descHtml) descHtml = '<p>Ders açıklaması bulunmuyor.</p>';
+            document.getElementById('courseDescription').innerHTML = descHtml;
+
+            await loadMedia();
+            await loadArticles();
+            await loadRating();
+        }
+
+        // Medya kaynaklarını yükle (beğeni sıralı)
+        async function loadMedia() {
+            const resources = await getMediaResources(currentCourseId);
+            const container = document.getElementById('mediaList');
+
+            if (!resources || resources.length === 0) {
+                container.innerHTML = '<div class="alert alert-warning">Medya kaynağı bulunmuyor.</div>';
+                return;
+            }
+
+            container.innerHTML = resources.map(r => {
+                const likedClass    = r.userVote === 'like'    ? 'liked'    : '';
+                const dislikedClass = r.userVote === 'dislike' ? 'disliked' : '';
+                return `
+                <div class="media-item" id="resource-${r.id}">
+                    <div class="media-header">
+                        <span class="media-channel">🎬 Video Kaynak</span>
+                        <span class="media-meta">👍 ${r.likes} 👎 ${r.dislikes}</span>
+                    </div>
+                    <p>${escapeHtml(r.description || 'Açıklama yok.')}</p>
+                    ${safeHttpUrl(r.link) ? `<a href="${escapeHtml(safeHttpUrl(r.link))}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:0.5rem;display:inline-block;">Derse Git</a>` : ''}
+                    <div class="media-actions" style="margin-top:0.75rem;">
+                        <button class="btn-like ${likedClass}" onclick="handleResourceLike(${r.id}, true)">👍 Beğen (<span class="like-count">${r.likes}</span>)</button>
+                        <button class="btn-like btn-dislike ${dislikedClass}" onclick="handleResourceLike(${r.id}, false)">👎 Beğenme (<span class="dislike-count">${r.dislikes}</span>)</button>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        // Makale kaynaklarını yükle
+        async function loadArticles() {
+            const resources = await getArticleResources(currentCourseId);
+            const container = document.getElementById('articlesList');
+
+            if (!resources || resources.length === 0) {
+                container.innerHTML = '<div class="alert alert-warning">Makale bulunmuyor.</div>';
+                return;
+            }
+
+            container.innerHTML = resources.map(r => {
+                const likedClass    = r.userVote === 'like'    ? 'liked'    : '';
+                const dislikedClass = r.userVote === 'dislike' ? 'disliked' : '';
+                return `
+                <div class="media-item" id="resource-${r.id}">
+                    <div class="media-header">
+                        <span class="media-channel">📄 Makale / PDF</span>
+                        <span class="media-meta">👍 ${r.likes} 👎 ${r.dislikes}</span>
+                    </div>
+                    <p>${escapeHtml(r.description || 'Açıklama yok.')}</p>
+                    ${safeHttpUrl(r.link) ? `<a href="${escapeHtml(safeHttpUrl(r.link))}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:0.5rem;display:inline-block;">Kaynağa Git</a>` : ''}
+                    <div class="media-actions" style="margin-top:0.75rem;">
+                        <button class="btn-like ${likedClass}" onclick="handleResourceLike(${r.id}, true)">👍 Beğen (<span class="like-count">${r.likes}</span>)</button>
+                        <button class="btn-like btn-dislike ${dislikedClass}" onclick="handleResourceLike(${r.id}, false)">👎 Beğenme (<span class="dislike-count">${r.dislikes}</span>)</button>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        // Kaynak oylama - API'ye gönder, DOM'u güncelle
+        async function handleResourceLike(resourceId, isLike) {
+            if (!tokenGetir()) { showAlert(currentLanguage === "en" ? "Sign in to vote." : "Oy vermek için giriş yapın.", "warning"); return; }
+            const sonuc = await updateResourceLike(currentCourseId, resourceId, isLike);
+            if (!sonuc) return;
+
+            const el = document.getElementById('resource-' + resourceId);
+            if (!el) return;
+
+            // Sayıları güncelle
+            const likeBtn    = el.querySelector('.btn-like:not(.btn-dislike)');
+            const dislikeBtn = el.querySelector('.btn-dislike');
+            if (likeBtn)    likeBtn.querySelector('.like-count').textContent    = sonuc.likes;
+            if (dislikeBtn) dislikeBtn.querySelector('.dislike-count').textContent = sonuc.dislikes;
+
+            // Aktif oy stilini güncelle
+            if (likeBtn)    likeBtn.classList.toggle('liked',    sonuc.kullanici_oyu === 'like');
+            if (dislikeBtn) dislikeBtn.classList.toggle('disliked', sonuc.kullanici_oyu === 'dislike');
+
+            // Başlık sayacını da güncelle
+            const meta = el.querySelector('.media-meta');
+            if (meta) meta.textContent = `👍 ${sonuc.likes} 👎 ${sonuc.dislikes}`;
+        }
+
+        // Site ortalama puanını göster
+        async function loadRating() {
+            const sonuc = await apiIstegi('/yorumlar.php?islem=istatistik');
+            const puan = sonuc?.veri?.site_puani ?? 0;
+            const yuvarlak = Math.round(puan);
+
+            document.getElementById('ratingValue').textContent = puan.toFixed(1);
+            document.getElementById('ratingStars').textContent =
+                '★'.repeat(yuvarlak) + '☆'.repeat(5 - yuvarlak);
+        }
+
+        function showTab(tabName) {
+            document.querySelectorAll('.course-details-tabs .tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.course-details > .tab-content').forEach(tab => tab.classList.remove('active'));
+
+            event.target.classList.add('active');
+            document.getElementById('tab' + tabName.charAt(0).toUpperCase() + tabName.slice(1)).classList.add('active');
+        }
+
+        function showSubTab(tabName) {
+            document.querySelectorAll('.sub-tabs .sub-tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.sub-tab-content').forEach(tab => tab.classList.remove('active'));
+
+            event.target.classList.add('active');
+            document.getElementById('subTab' + tabName.charAt(0).toUpperCase() + tabName.slice(1)).classList.add('active');
+        }
+    </script>
+</body>
+</html>

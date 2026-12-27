@@ -1,0 +1,1720 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UniBridge · Database reference</title>
+<style>body{font:16px/1.55 system-ui;margin:0 auto;max-width:1250px;padding:3vw;color:#153634;background:#f5f8f6}a{color:#006962}h1,h2,h3{line-height:1.18;letter-spacing:-.02em}h1{font-size:clamp(30px,4vw,50px)}h2{margin:2em 0 .5em}nav{display:flex;gap:10px;flex-wrap:wrap}nav a{background:white;border:1px solid #bedad5;border-radius:8px;padding:6px 11px;text-decoration:none}section,article{overflow:auto;background:white;margin:1em 0 1.8em;border-radius:14px;padding:20px;border:1px solid #d1e3df}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:7px;border-bottom:1px solid #dfede9;font-size:14px;vertical-align:top;overflow-wrap:anywhere}th{background:#e7f6f1}article:target{border-color:#00796b}code{font-size:14px}summary{cursor:pointer;font-weight:600}svg{display:block;margin:auto}p{max-width:85ch}@media print{article{break-inside:avoid}svg{width:100%;height:auto}section{overflow:visible}}</style>
+<header id="top"><h1>UniBridge database</h1><p>53 tables · 336 columns · 87 foreign keys. Generated from the migrated MariaDB schema. Arrows run from child to parent. The labels show the child columns. Pale boxes refer to tables in another section. Scroll within each diagram to see larger relationships.</p></header>
+<nav><a href="#area0">Identity and access</a><a href="#area1">Academic catalog</a><a href="#area2">Course contributions</a><a href="#area3">Community and moderation</a><a href="#area4">Professional mentorship</a><a href="#area5">Industry partnerships</a><a href="#dictionary">Column dictionary</a></nav>
+<h2 id="area0">Identity and access</h2><a href="#top">Back to index</a><section><svg width="625pt" height="475pt"
+ viewBox="0.00 0.00 625.00 475.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g0_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 471)">
+<title>ER</title>
+<!-- mentorship_eligibility -->
+<g id="g0_node1" class="node">
+<title>mentorship_eligibility</title>
+<g id="g0_a_node1"><a xlink:href="#mentorship_eligibility" xlink:title="mentorship_eligibility">
+<path fill="#11564f" stroke="#0d6961" d="M375,-467C375,-467 263,-467 263,-467 257,-467 251,-461 251,-455 251,-455 251,-443 251,-443 251,-437 257,-431 263,-431 263,-431 375,-431 375,-431 381,-431 387,-437 387,-443 387,-443 387,-455 387,-455 387,-461 381,-467 375,-467"/>
+<text text-anchor="middle" x="319" y="-446.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_eligibility</text>
+</a>
+</g>
+</g>
+<!-- bolumler -->
+<g id="g0_node2" class="node">
+<title>bolumler</title>
+<g id="g0_a_node2"><a xlink:href="#bolumler" xlink:title="bolumler">
+<path fill="#e6f4f1" stroke="#0d6961" d="M600,-410C600,-410 557,-410 557,-410 551,-410 545,-404 545,-398 545,-398 545,-386 545,-386 545,-380 551,-374 557,-374 557,-374 600,-374 600,-374 606,-374 612,-380 612,-386 612,-386 612,-398 612,-398 612,-404 606,-410 600,-410"/>
+<text text-anchor="middle" x="578.5" y="-389.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">bolumler</text>
+</a>
+</g>
+</g>
+<!-- mentorship_eligibility&#45;&gt;bolumler -->
+<g id="g0_edge1" class="edge">
+<title>mentorship_eligibility&#45;&gt;bolumler</title>
+<path fill="none" stroke="#6c8d89" d="M387.43,-456.26C425.93,-457.98 474.46,-455.93 515,-441 530.01,-435.47 544.25,-424.89 555.34,-414.97"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="557.04,-416.73 560.52,-410.18 553.71,-413.14 557.04,-416.73"/>
+<text text-anchor="middle" x="463.5" y="-458.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">department_id</text>
+</g>
+<!-- kullanicilar -->
+<g id="g0_node3" class="node">
+<title>kullanicilar</title>
+<g id="g0_a_node3"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#11564f" stroke="#0d6961" d="M605,-218C605,-218 552,-218 552,-218 546,-218 540,-212 540,-206 540,-206 540,-194 540,-194 540,-188 546,-182 552,-182 552,-182 605,-182 605,-182 611,-182 617,-188 617,-194 617,-194 617,-206 617,-206 617,-212 611,-218 605,-218"/>
+<text text-anchor="middle" x="578.5" y="-197.2" font-family="DejaVu Sans" font-size="11.00" fill="white">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- mentorship_eligibility&#45;&gt;kullanicilar -->
+<g id="g0_edge2" class="edge">
+<title>mentorship_eligibility&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M387.21,-433.75C441.67,-421.14 510.16,-404.58 515,-400 540.65,-375.76 563.33,-273.36 572.8,-225.22"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="575.22,-225.59 574.15,-218.25 570.41,-224.65 575.22,-225.59"/>
+<text text-anchor="middle" x="463.5" y="-429.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">updated_by</text>
+</g>
+<!-- mentor_experience -->
+<g id="g0_node4" class="node">
+<title>mentor_experience</title>
+<g id="g0_a_node4"><a xlink:href="#mentor_experience" xlink:title="mentor_experience">
+<path fill="#11564f" stroke="#0d6961" d="M115.5,-345C115.5,-345 15.5,-345 15.5,-345 9.5,-345 3.5,-339 3.5,-333 3.5,-333 3.5,-321 3.5,-321 3.5,-315 9.5,-309 15.5,-309 15.5,-309 115.5,-309 115.5,-309 121.5,-309 127.5,-315 127.5,-321 127.5,-321 127.5,-333 127.5,-333 127.5,-339 121.5,-345 115.5,-345"/>
+<text text-anchor="middle" x="65.5" y="-324.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentor_experience</text>
+</a>
+</g>
+</g>
+<!-- mentor_profiles -->
+<g id="g0_node5" class="node">
+<title>mentor_profiles</title>
+<g id="g0_a_node5"><a xlink:href="#mentor_profiles" xlink:title="mentor_profiles">
+<path fill="#11564f" stroke="#0d6961" d="M359,-345C359,-345 279,-345 279,-345 273,-345 267,-339 267,-333 267,-333 267,-321 267,-321 267,-315 273,-309 279,-309 279,-309 359,-309 359,-309 365,-309 371,-315 371,-321 371,-321 371,-333 371,-333 371,-339 365,-345 359,-345"/>
+<text text-anchor="middle" x="319" y="-324.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentor_profiles</text>
+</a>
+</g>
+</g>
+<!-- mentor_experience&#45;&gt;mentor_profiles -->
+<g id="g0_edge3" class="edge">
+<title>mentor_experience&#45;&gt;mentor_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M127.7,-327C167.81,-327 219.93,-327 259.49,-327"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="259.72,-329.45 266.72,-327 259.72,-324.55 259.72,-329.45"/>
+<text text-anchor="middle" x="191" y="-329.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">mentor_user_id</text>
+</g>
+<!-- mentor_profiles&#45;&gt;bolumler -->
+<g id="g0_edge5" class="edge">
+<title>mentor_profiles&#45;&gt;bolumler</title>
+<path fill="none" stroke="#6c8d89" d="M358.24,-345.11C374.51,-352.2 393.88,-359.85 412,-365 454.22,-376.99 504.12,-384.22 538,-388.14"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="537.75,-390.58 544.98,-388.93 538.3,-385.71 537.75,-390.58"/>
+<text text-anchor="middle" x="463.5" y="-387.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">alumni_department_id</text>
+</g>
+<!-- mentor_profiles&#45;&gt;kullanicilar -->
+<g id="g0_edge4" class="edge">
+<title>mentor_profiles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M371.42,-320.13C420.94,-312.78 491.67,-300.1 515,-285 537.93,-270.16 555.36,-243.76 565.91,-224.31"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="568.13,-225.34 569.22,-218 563.8,-223.06 568.13,-225.34"/>
+<text text-anchor="middle" x="463.5" y="-315.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- mentor_verifications -->
+<g id="g0_node6" class="node">
+<title>mentor_verifications</title>
+<g id="g0_a_node6"><a xlink:href="#mentor_verifications" xlink:title="mentor_verifications">
+<path fill="#11564f" stroke="#0d6961" d="M119,-257C119,-257 12,-257 12,-257 6,-257 0,-251 0,-245 0,-245 0,-233 0,-233 0,-227 6,-221 12,-221 12,-221 119,-221 119,-221 125,-221 131,-227 131,-233 131,-233 131,-245 131,-245 131,-251 125,-257 119,-257"/>
+<text text-anchor="middle" x="65.5" y="-236.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentor_verifications</text>
+</a>
+</g>
+</g>
+<!-- mentor_verifications&#45;&gt;kullanicilar -->
+<g id="g0_edge7" class="edge">
+<title>mentor_verifications&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M131.22,-234.06C236.46,-226.03 442.05,-210.34 532.72,-203.42"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="533.03,-205.85 539.83,-202.88 532.66,-200.97 533.03,-205.85"/>
+<text text-anchor="middle" x="319" y="-226.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- mentor_verifications&#45;&gt;mentor_profiles -->
+<g id="g0_edge6" class="edge">
+<title>mentor_verifications&#45;&gt;mentor_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M118,-257.02C159.33,-271.48 217.34,-291.78 260.25,-306.79"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="259.58,-309.15 267,-309.15 261.2,-304.53 259.58,-309.15"/>
+<text text-anchor="middle" x="191" y="-295.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">mentor_user_id</text>
+</g>
+<!-- notifications -->
+<g id="g0_node7" class="node">
+<title>notifications</title>
+<g id="g0_a_node7"><a xlink:href="#notifications" xlink:title="notifications">
+<path fill="#11564f" stroke="#0d6961" d="M350,-95C350,-95 288,-95 288,-95 282,-95 276,-89 276,-83 276,-83 276,-71 276,-71 276,-65 282,-59 288,-59 288,-59 350,-59 350,-59 356,-59 362,-65 362,-71 362,-71 362,-83 362,-83 362,-89 356,-95 350,-95"/>
+<text text-anchor="middle" x="319" y="-74.2" font-family="DejaVu Sans" font-size="11.00" fill="white">notifications</text>
+</a>
+</g>
+</g>
+<!-- notifications&#45;&gt;kullanicilar -->
+<g id="g0_edge8" class="edge">
+<title>notifications&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M362.21,-73.48C404.18,-72.06 468.8,-75.67 515,-105 540.98,-121.5 558.49,-153.12 568.22,-175.34"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="566.01,-176.41 570.99,-181.91 570.52,-174.5 566.01,-176.41"/>
+<text text-anchor="middle" x="463.5" y="-107.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- oturumlar -->
+<g id="g0_node8" class="node">
+<title>oturumlar</title>
+<g id="g0_a_node8"><a xlink:href="#oturumlar" xlink:title="oturumlar">
+<path fill="#11564f" stroke="#0d6961" d="M343.5,-36C343.5,-36 294.5,-36 294.5,-36 288.5,-36 282.5,-30 282.5,-24 282.5,-24 282.5,-12 282.5,-12 282.5,-6 288.5,0 294.5,0 294.5,0 343.5,0 343.5,0 349.5,0 355.5,-6 355.5,-12 355.5,-12 355.5,-24 355.5,-24 355.5,-30 349.5,-36 343.5,-36"/>
+<text text-anchor="middle" x="319" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="white">oturumlar</text>
+</a>
+</g>
+</g>
+<!-- oturumlar&#45;&gt;kullanicilar -->
+<g id="g0_edge9" class="edge">
+<title>oturumlar&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M355.75,-16.48C398.29,-16.56 469.28,-22.91 515,-60 550.79,-89.03 566.75,-142.82 573.34,-174.61"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="571,-175.41 574.75,-181.8 575.81,-174.46 571,-175.41"/>
+<text text-anchor="middle" x="463.5" y="-62.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">kullanici_id</text>
+</g>
+<!-- student_profiles -->
+<g id="g0_node9" class="node">
+<title>student_profiles</title>
+<g id="g0_a_node9"><a xlink:href="#student_profiles" xlink:title="student_profiles">
+<path fill="#11564f" stroke="#0d6961" d="M360,-286C360,-286 278,-286 278,-286 272,-286 266,-280 266,-274 266,-274 266,-262 266,-262 266,-256 272,-250 278,-250 278,-250 360,-250 360,-250 366,-250 372,-256 372,-262 372,-262 372,-274 372,-274 372,-280 366,-286 360,-286"/>
+<text text-anchor="middle" x="319" y="-265.2" font-family="DejaVu Sans" font-size="11.00" fill="white">student_profiles</text>
+</a>
+</g>
+</g>
+<!-- student_profiles&#45;&gt;bolumler -->
+<g id="g0_edge11" class="edge">
+<title>student_profiles&#45;&gt;bolumler</title>
+<path fill="none" stroke="#6c8d89" d="M367.6,-286.15C374.39,-289.63 381.07,-293.58 387,-298 400.65,-308.16 397.56,-317.99 412,-327 452.15,-352.05 471.44,-335.51 515,-354 525.36,-358.39 536.03,-364.3 545.56,-370.14"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="544.41,-372.31 551.64,-373.96 547.01,-368.16 544.41,-372.31"/>
+<text text-anchor="middle" x="463.5" y="-356.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">department_id</text>
+</g>
+<!-- student_profiles&#45;&gt;kullanicilar -->
+<g id="g0_edge10" class="edge">
+<title>student_profiles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M372.39,-251.48C385.3,-247.57 399.11,-243.51 412,-240 452.74,-228.89 499.54,-217.72 532.95,-210.02"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="533.6,-212.39 539.87,-208.44 532.5,-207.61 533.6,-212.39"/>
+<text text-anchor="middle" x="463.5" y="-242.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- student_profiles&#45;&gt;kullanicilar -->
+<g id="g0_edge12" class="edge">
+<title>student_profiles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M372.02,-271.63C412.46,-272.55 469.19,-269.6 515,-251 530.28,-244.8 544.72,-233.51 555.87,-223.13"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="557.72,-224.75 561.06,-218.14 554.32,-221.22 557.72,-224.75"/>
+<text text-anchor="middle" x="463.5" y="-272.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- user_roles -->
+<g id="g0_node10" class="node">
+<title>user_roles</title>
+<g id="g0_a_node10"><a xlink:href="#user_roles" xlink:title="user_roles">
+<path fill="#11564f" stroke="#0d6961" d="M344.5,-154C344.5,-154 293.5,-154 293.5,-154 287.5,-154 281.5,-148 281.5,-142 281.5,-142 281.5,-130 281.5,-130 281.5,-124 287.5,-118 293.5,-118 293.5,-118 344.5,-118 344.5,-118 350.5,-118 356.5,-124 356.5,-130 356.5,-130 356.5,-142 356.5,-142 356.5,-148 350.5,-154 344.5,-154"/>
+<text text-anchor="middle" x="319" y="-133.2" font-family="DejaVu Sans" font-size="11.00" fill="white">user_roles</text>
+</a>
+</g>
+</g>
+<!-- user_roles&#45;&gt;kullanicilar -->
+<g id="g0_edge13" class="edge">
+<title>user_roles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M356.52,-140.48C396.14,-145.9 460.97,-156.43 515,-173 521.06,-174.86 527.32,-177.12 533.43,-179.54"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="532.59,-181.84 539.99,-182.21 534.44,-177.3 532.59,-181.84"/>
+<text text-anchor="middle" x="463.5" y="-175.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- user_roles&#45;&gt;kullanicilar -->
+<g id="g0_edge14" class="edge">
+<title>user_roles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M356.55,-127.48C397.05,-119.9 463.45,-113.05 515,-135 534.58,-143.34 550.99,-161.15 562.08,-176.03"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="560.13,-177.51 566.2,-181.76 564.11,-174.65 560.13,-177.51"/>
+<text text-anchor="middle" x="463.5" y="-137.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">granted_by</text>
+</g>
+<!-- auth_rate_limits -->
+<g id="g0_node11" class="node">
+<title>auth_rate_limits</title>
+<g id="g0_a_node11"><a xlink:href="#auth_rate_limits" xlink:title="auth_rate_limits">
+<path fill="#11564f" stroke="#0d6961" d="M106.5,-404C106.5,-404 24.5,-404 24.5,-404 18.5,-404 12.5,-398 12.5,-392 12.5,-392 12.5,-380 12.5,-380 12.5,-374 18.5,-368 24.5,-368 24.5,-368 106.5,-368 106.5,-368 112.5,-368 118.5,-374 118.5,-380 118.5,-380 118.5,-392 118.5,-392 118.5,-398 112.5,-404 106.5,-404"/>
+<text text-anchor="middle" x="65.5" y="-383.2" font-family="DejaVu Sans" font-size="11.00" fill="white">auth_rate_limits</text>
+</a>
+</g>
+</g>
+<!-- schema_migrations -->
+<g id="g0_node12" class="node">
+<title>schema_migrations</title>
+<g id="g0_a_node12"><a xlink:href="#schema_migrations" xlink:title="schema_migrations">
+<path fill="#11564f" stroke="#0d6961" d="M116,-463C116,-463 15,-463 15,-463 9,-463 3,-457 3,-451 3,-451 3,-439 3,-439 3,-433 9,-427 15,-427 15,-427 116,-427 116,-427 122,-427 128,-433 128,-439 128,-439 128,-451 128,-451 128,-457 122,-463 116,-463"/>
+<text text-anchor="middle" x="65.5" y="-442.2" font-family="DejaVu Sans" font-size="11.00" fill="white">schema_migrations</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="area1">Academic catalog</h2><a href="#top">Back to index</a><section><svg width="1055pt" height="300pt"
+ viewBox="0.00 0.00 1055.00 300.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g1_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 296)">
+<title>ER</title>
+<!-- bolumler -->
+<g id="g1_node1" class="node">
+<title>bolumler</title>
+<g id="g1_a_node1"><a xlink:href="#bolumler" xlink:title="bolumler">
+<path fill="#11564f" stroke="#0d6961" d="M656,-254C656,-254 613,-254 613,-254 607,-254 601,-248 601,-242 601,-242 601,-230 601,-230 601,-224 607,-218 613,-218 613,-218 656,-218 656,-218 662,-218 668,-224 668,-230 668,-230 668,-242 668,-242 668,-248 662,-254 656,-254"/>
+<text text-anchor="middle" x="634.5" y="-233.2" font-family="DejaVu Sans" font-size="11.00" fill="white">bolumler</text>
+</a>
+</g>
+</g>
+<!-- fakulteler -->
+<g id="g1_node2" class="node">
+<title>fakulteler</title>
+<g id="g1_a_node2"><a xlink:href="#fakulteler" xlink:title="fakulteler">
+<path fill="#11564f" stroke="#0d6961" d="M839,-226C839,-226 793,-226 793,-226 787,-226 781,-220 781,-214 781,-214 781,-202 781,-202 781,-196 787,-190 793,-190 793,-190 839,-190 839,-190 845,-190 851,-196 851,-202 851,-202 851,-214 851,-214 851,-220 845,-226 839,-226"/>
+<text text-anchor="middle" x="816" y="-205.2" font-family="DejaVu Sans" font-size="11.00" fill="white">fakulteler</text>
+</a>
+</g>
+</g>
+<!-- bolumler&#45;&gt;fakulteler -->
+<g id="g1_edge1" class="edge">
+<title>bolumler&#45;&gt;fakulteler</title>
+<path fill="none" stroke="#6c8d89" d="M668.01,-230.93C697.69,-226.3 741.7,-219.43 773.83,-214.42"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="774.37,-216.82 780.9,-213.32 773.61,-211.98 774.37,-216.82"/>
+<text text-anchor="middle" x="727" y="-228.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">fakulte_id</text>
+</g>
+<!-- universiteler -->
+<g id="g1_node9" class="node">
+<title>universiteler</title>
+<g id="g1_a_node9"><a xlink:href="#universiteler" xlink:title="universiteler">
+<path fill="#11564f" stroke="#0d6961" d="M1035,-226C1035,-226 971,-226 971,-226 965,-226 959,-220 959,-214 959,-214 959,-202 959,-202 959,-196 965,-190 971,-190 971,-190 1035,-190 1035,-190 1041,-190 1047,-196 1047,-202 1047,-202 1047,-214 1047,-214 1047,-220 1041,-226 1035,-226"/>
+<text text-anchor="middle" x="1003" y="-205.2" font-family="DejaVu Sans" font-size="11.00" fill="white">universiteler</text>
+</a>
+</g>
+</g>
+<!-- fakulteler&#45;&gt;universiteler -->
+<g id="g1_edge7" class="edge">
+<title>fakulteler&#45;&gt;universiteler</title>
+<path fill="none" stroke="#6c8d89" d="M851.36,-208C879.54,-208 919.81,-208 951.62,-208"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="951.69,-210.45 958.69,-208 951.69,-205.55 951.69,-210.45"/>
+<text text-anchor="middle" x="905" y="-210.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">universite_id</text>
+</g>
+<!-- course_levels -->
+<g id="g1_node3" class="node">
+<title>course_levels</title>
+<g id="g1_a_node3"><a xlink:href="#course_levels" xlink:title="course_levels">
+<path fill="#11564f" stroke="#0d6961" d="M281.5,-194C281.5,-194 212.5,-194 212.5,-194 206.5,-194 200.5,-188 200.5,-182 200.5,-182 200.5,-170 200.5,-170 200.5,-164 206.5,-158 212.5,-158 212.5,-158 281.5,-158 281.5,-158 287.5,-158 293.5,-164 293.5,-170 293.5,-170 293.5,-182 293.5,-182 293.5,-188 287.5,-194 281.5,-194"/>
+<text text-anchor="middle" x="247" y="-173.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_levels</text>
+</a>
+</g>
+</g>
+<!-- kurslar -->
+<g id="g1_node4" class="node">
+<title>kurslar</title>
+<g id="g1_a_node4"><a xlink:href="#kurslar" xlink:title="kurslar">
+<path fill="#11564f" stroke="#0d6961" d="M456,-175C456,-175 424,-175 424,-175 418,-175 412,-169 412,-163 412,-163 412,-151 412,-151 412,-145 418,-139 424,-139 424,-139 456,-139 456,-139 462,-139 468,-145 468,-151 468,-151 468,-163 468,-163 468,-169 462,-175 456,-175"/>
+<text text-anchor="middle" x="440" y="-154.2" font-family="DejaVu Sans" font-size="11.00" fill="white">kurslar</text>
+</a>
+</g>
+</g>
+<!-- course_levels&#45;&gt;kurslar -->
+<g id="g1_edge2" class="edge">
+<title>course_levels&#45;&gt;kurslar</title>
+<path fill="none" stroke="#6c8d89" d="M293.75,-171.45C327.87,-168.05 373.76,-163.49 404.75,-160.41"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="405.18,-162.83 411.91,-159.7 404.7,-157.95 405.18,-162.83"/>
+<text text-anchor="middle" x="358" y="-169.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">course_id</text>
+</g>
+<!-- kurslar&#45;&gt;bolumler -->
+<g id="g1_edge14" class="edge">
+<title>kurslar&#45;&gt;bolumler</title>
+<path fill="none" stroke="#6c8d89" d="M457.72,-175.15C467.23,-184.45 479.84,-195.22 493,-202 524.68,-218.31 564.43,-226.98 593.56,-231.48"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="593.44,-233.94 600.73,-232.53 594.16,-229.09 593.44,-233.94"/>
+<text text-anchor="middle" x="532" y="-229.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">bolum_id</text>
+</g>
+<!-- kurslar&#45;&gt;fakulteler -->
+<g id="g1_edge13" class="edge">
+<title>kurslar&#45;&gt;fakulteler</title>
+<path fill="none" stroke="#6c8d89" d="M468.2,-160.71C532.93,-169.54 696.46,-191.84 773.56,-202.35"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="773.48,-204.81 780.75,-203.33 774.15,-199.96 773.48,-204.81"/>
+<text text-anchor="middle" x="634.5" y="-190.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">fakulte_id</text>
+</g>
+<!-- kullanicilar -->
+<g id="g1_node8" class="node">
+<title>kullanicilar</title>
+<g id="g1_a_node8"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M661,-78C661,-78 608,-78 608,-78 602,-78 596,-72 596,-66 596,-66 596,-54 596,-54 596,-48 602,-42 608,-42 608,-42 661,-42 661,-42 667,-42 673,-48 673,-54 673,-54 673,-66 673,-66 673,-72 667,-78 661,-78"/>
+<text text-anchor="middle" x="634.5" y="-57.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- kurslar&#45;&gt;kullanicilar -->
+<g id="g1_edge15" class="edge">
+<title>kurslar&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M453.33,-138.85C462.8,-126.22 476.94,-109.94 493,-100 509.06,-90.06 553.97,-78.15 588.74,-69.93"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="589.73,-72.21 595.99,-68.23 588.62,-67.44 589.73,-72.21"/>
+<text text-anchor="middle" x="532" y="-102.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">ekleyen_id</text>
+</g>
+<!-- kurslar&#45;&gt;universiteler -->
+<g id="g1_edge12" class="edge">
+<title>kurslar&#45;&gt;universiteler</title>
+<path fill="none" stroke="#6c8d89" d="M468.15,-156.98C494.46,-157.06 535.48,-157.46 571,-159 695.64,-164.41 727.3,-162.76 851,-179 884.94,-183.45 922.76,-190.72 952.06,-196.87"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="951.58,-199.27 958.94,-198.32 952.59,-194.48 951.58,-199.27"/>
+<text text-anchor="middle" x="727" y="-170.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">universite_id</text>
+</g>
+<!-- course_offerings -->
+<g id="g1_node5" class="node">
+<title>course_offerings</title>
+<g id="g1_a_node5"><a xlink:href="#course_offerings" xlink:title="course_offerings">
+<path fill="#11564f" stroke="#0d6961" d="M289.5,-261C289.5,-261 204.5,-261 204.5,-261 198.5,-261 192.5,-255 192.5,-249 192.5,-249 192.5,-237 192.5,-237 192.5,-231 198.5,-225 204.5,-225 204.5,-225 289.5,-225 289.5,-225 295.5,-225 301.5,-231 301.5,-237 301.5,-237 301.5,-249 301.5,-249 301.5,-255 295.5,-261 289.5,-261"/>
+<text text-anchor="middle" x="247" y="-240.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_offerings</text>
+</a>
+</g>
+</g>
+<!-- course_offerings&#45;&gt;kurslar -->
+<g id="g1_edge3" class="edge">
+<title>course_offerings&#45;&gt;kurslar</title>
+<path fill="none" stroke="#6c8d89" d="M290.14,-224.96C317.79,-213.01 354.67,-196.86 387,-182 392.95,-179.27 399.25,-176.3 405.33,-173.39"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="406.57,-175.52 411.83,-170.28 404.45,-171.1 406.57,-175.52"/>
+<text text-anchor="middle" x="358" y="-209.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">course_id</text>
+</g>
+<!-- instructors -->
+<g id="g1_node6" class="node">
+<title>instructors</title>
+<g id="g1_a_node6"><a xlink:href="#instructors" xlink:title="instructors">
+<path fill="#11564f" stroke="#0d6961" d="M559,-292C559,-292 505,-292 505,-292 499,-292 493,-286 493,-280 493,-280 493,-268 493,-268 493,-262 499,-256 505,-256 505,-256 559,-256 559,-256 565,-256 571,-262 571,-268 571,-268 571,-280 571,-280 571,-286 565,-292 559,-292"/>
+<text text-anchor="middle" x="532" y="-271.2" font-family="DejaVu Sans" font-size="11.00" fill="white">instructors</text>
+</a>
+</g>
+</g>
+<!-- course_offerings&#45;&gt;instructors -->
+<g id="g1_edge4" class="edge">
+<title>course_offerings&#45;&gt;instructors</title>
+<path fill="none" stroke="#6c8d89" d="M301.56,-248.87C354.71,-254.69 435.29,-263.52 485.45,-269.01"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="485.4,-271.47 492.62,-269.8 485.93,-266.6 485.4,-271.47"/>
+<text text-anchor="middle" x="358" y="-259.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">instructor_id</text>
+</g>
+<!-- instructors&#45;&gt;universiteler -->
+<g id="g1_edge8" class="edge">
+<title>instructors&#45;&gt;universiteler</title>
+<path fill="none" stroke="#6c8d89" d="M571.11,-272.84C599.31,-271.74 638.63,-269.68 673,-266 789.9,-253.5 818.73,-246.12 934,-223 939.79,-221.84 945.85,-220.57 951.87,-219.29"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="952.56,-221.64 958.89,-217.77 951.53,-216.85 952.56,-221.64"/>
+<text text-anchor="middle" x="727" y="-265.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">university_id</text>
+</g>
+<!-- ders_aciklamalari -->
+<g id="g1_node7" class="node">
+<title>ders_aciklamalari</title>
+<g id="g1_a_node7"><a xlink:href="#ders_aciklamalari" xlink:title="ders_aciklamalari">
+<path fill="#11564f" stroke="#0d6961" d="M292,-122C292,-122 202,-122 202,-122 196,-122 190,-116 190,-110 190,-110 190,-98 190,-98 190,-92 196,-86 202,-86 202,-86 292,-86 292,-86 298,-86 304,-92 304,-98 304,-98 304,-110 304,-110 304,-116 298,-122 292,-122"/>
+<text text-anchor="middle" x="247" y="-101.2" font-family="DejaVu Sans" font-size="11.00" fill="white">ders_aciklamalari</text>
+</a>
+</g>
+</g>
+<!-- ders_aciklamalari&#45;&gt;kurslar -->
+<g id="g1_edge5" class="edge">
+<title>ders_aciklamalari&#45;&gt;kurslar</title>
+<path fill="none" stroke="#6c8d89" d="M304.02,-119.54C336.79,-128.64 377.1,-139.82 405.09,-147.59"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="404.53,-149.98 411.93,-149.49 405.84,-145.26 404.53,-149.98"/>
+<text text-anchor="middle" x="358" y="-144.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">kurs_id</text>
+</g>
+<!-- ders_aciklamalari&#45;&gt;kullanicilar -->
+<g id="g1_edge6" class="edge">
+<title>ders_aciklamalari&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M293.22,-85.87C304.72,-81.96 317.17,-78.31 329,-76 419.87,-58.27 528.7,-57.3 588.53,-58.46"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="588.53,-60.91 595.58,-58.61 588.64,-56.01 588.53,-60.91"/>
+<text text-anchor="middle" x="440" y="-66.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">ogrenci_id</text>
+</g>
+<!-- kaynaklar -->
+<g id="g1_node10" class="node">
+<title>kaynaklar</title>
+<g id="g1_a_node10"><a xlink:href="#kaynaklar" xlink:title="kaynaklar">
+<path fill="#11564f" stroke="#0d6961" d="M271,-36C271,-36 223,-36 223,-36 217,-36 211,-30 211,-24 211,-24 211,-12 211,-12 211,-6 217,0 223,0 223,0 271,0 271,0 277,0 283,-6 283,-12 283,-12 283,-24 283,-24 283,-30 277,-36 271,-36"/>
+<text text-anchor="middle" x="247" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="white">kaynaklar</text>
+</a>
+</g>
+</g>
+<!-- kaynaklar&#45;&gt;kurslar -->
+<g id="g1_edge9" class="edge">
+<title>kaynaklar&#45;&gt;kurslar</title>
+<path fill="none" stroke="#6c8d89" d="M276.28,-36.1C304.8,-54.64 349.79,-84.66 387,-113 395.71,-119.64 404.93,-127.23 413.14,-134.22"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="411.74,-136.25 418.65,-138.94 414.93,-132.53 411.74,-136.25"/>
+<text text-anchor="middle" x="358" y="-115.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">kurs_id</text>
+</g>
+<!-- kaynaklar&#45;&gt;kullanicilar -->
+<g id="g1_edge10" class="edge">
+<title>kaynaklar&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M283.18,-16.67C326.72,-15.47 403.07,-14.85 468,-22 514.44,-27.11 525.55,-32.2 571,-43 576.82,-44.38 582.92,-45.93 588.93,-47.5"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="588.53,-49.93 595.92,-49.36 589.79,-45.19 588.53,-49.93"/>
+<text text-anchor="middle" x="440" y="-24.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">ekleyen_id</text>
+</g>
+<!-- kaynak_oylari -->
+<g id="g1_node11" class="node">
+<title>kaynak_oylari</title>
+<g id="g1_a_node11"><a xlink:href="#kaynak_oylari" xlink:title="kaynak_oylari">
+<path fill="#11564f" stroke="#0d6961" d="M82,-36C82,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 82,0 82,0 88,0 94,-6 94,-12 94,-12 94,-24 94,-24 94,-30 88,-36 82,-36"/>
+<text text-anchor="middle" x="47" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="white">kaynak_oylari</text>
+</a>
+</g>
+</g>
+<!-- kaynak_oylari&#45;&gt;kaynaklar -->
+<g id="g1_edge11" class="edge">
+<title>kaynak_oylari&#45;&gt;kaynaklar</title>
+<path fill="none" stroke="#6c8d89" d="M94.17,-18C127.32,-18 171.64,-18 203.83,-18"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="203.92,-20.45 210.92,-18 203.92,-15.55 203.92,-20.45"/>
+<text text-anchor="middle" x="142" y="-20.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">kaynak_id</text>
+</g>
+<!-- site_ayarlari -->
+<g id="g1_node12" class="node">
+<title>site_ayarlari</title>
+<g id="g1_a_node12"><a xlink:href="#site_ayarlari" xlink:title="site_ayarlari">
+<path fill="#11564f" stroke="#0d6961" d="M78,-95C78,-95 16,-95 16,-95 10,-95 4,-89 4,-83 4,-83 4,-71 4,-71 4,-65 10,-59 16,-59 16,-59 78,-59 78,-59 84,-59 90,-65 90,-71 90,-71 90,-83 90,-83 90,-89 84,-95 78,-95"/>
+<text text-anchor="middle" x="47" y="-74.2" font-family="DejaVu Sans" font-size="11.00" fill="white">site_ayarlari</text>
+</a>
+</g>
+</g>
+<!-- yorumlar -->
+<g id="g1_node13" class="node">
+<title>yorumlar</title>
+<g id="g1_a_node13"><a xlink:href="#yorumlar" xlink:title="yorumlar">
+<path fill="#11564f" stroke="#0d6961" d="M69,-154C69,-154 25,-154 25,-154 19,-154 13,-148 13,-142 13,-142 13,-130 13,-130 13,-124 19,-118 25,-118 25,-118 69,-118 69,-118 75,-118 81,-124 81,-130 81,-130 81,-142 81,-142 81,-148 75,-154 69,-154"/>
+<text text-anchor="middle" x="47" y="-133.2" font-family="DejaVu Sans" font-size="11.00" fill="white">yorumlar</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="area2">Course contributions</h2><a href="#top">Back to index</a><section><svg width="831pt" height="323pt"
+ viewBox="0.00 0.00 831.00 323.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g2_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 319)">
+<title>ER</title>
+<!-- course_answers -->
+<g id="g2_node1" class="node">
+<title>course_answers</title>
+<g id="g2_a_node1"><a xlink:href="#course_answers" xlink:title="course_answers">
+<path fill="#11564f" stroke="#0d6961" d="M369,-197C369,-197 287,-197 287,-197 281,-197 275,-191 275,-185 275,-185 275,-173 275,-173 275,-167 281,-161 287,-161 287,-161 369,-161 369,-161 375,-161 381,-167 381,-173 381,-173 381,-185 381,-185 381,-191 375,-197 369,-197"/>
+<text text-anchor="middle" x="328" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_answers</text>
+</a>
+</g>
+</g>
+<!-- course_questions -->
+<g id="g2_node2" class="node">
+<title>course_questions</title>
+<g id="g2_a_node2"><a xlink:href="#course_questions" xlink:title="course_questions">
+<path fill="#11564f" stroke="#0d6961" d="M595.5,-248C595.5,-248 505.5,-248 505.5,-248 499.5,-248 493.5,-242 493.5,-236 493.5,-236 493.5,-224 493.5,-224 493.5,-218 499.5,-212 505.5,-212 505.5,-212 595.5,-212 595.5,-212 601.5,-212 607.5,-218 607.5,-224 607.5,-224 607.5,-236 607.5,-236 607.5,-242 601.5,-248 595.5,-248"/>
+<text text-anchor="middle" x="550.5" y="-227.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_questions</text>
+</a>
+</g>
+</g>
+<!-- course_answers&#45;&gt;course_questions -->
+<g id="g2_edge1" class="edge">
+<title>course_answers&#45;&gt;course_questions</title>
+<path fill="none" stroke="#6c8d89" d="M381.26,-191.09C412.76,-198.37 453.1,-207.7 486.39,-215.4"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="486,-217.83 493.38,-217.02 487.11,-213.05 486,-217.83"/>
+<text text-anchor="middle" x="436" y="-211.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">question_id</text>
+</g>
+<!-- kullanicilar -->
+<g id="g2_node3" class="node">
+<title>kullanicilar</title>
+<g id="g2_a_node3"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M795,-139C795,-139 742,-139 742,-139 736,-139 730,-133 730,-127 730,-127 730,-115 730,-115 730,-109 736,-103 742,-103 742,-103 795,-103 795,-103 801,-103 807,-109 807,-115 807,-115 807,-127 807,-127 807,-133 801,-139 795,-139"/>
+<text text-anchor="middle" x="768.5" y="-118.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- course_answers&#45;&gt;kullanicilar -->
+<g id="g2_edge2" class="edge">
+<title>course_answers&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M381.09,-174.71C451.3,-168.56 580.07,-155.95 689,-138 699.95,-136.2 711.67,-133.87 722.64,-131.52"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="723.4,-133.87 729.71,-129.98 722.35,-129.08 723.4,-133.87"/>
+<text text-anchor="middle" x="550.5" y="-166.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- course_questions&#45;&gt;kullanicilar -->
+<g id="g2_edge9" class="edge">
+<title>course_questions&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M607.63,-220.67C633.49,-214.86 663.93,-205.78 689,-192 711.23,-179.78 732.31,-160.1 747.02,-144.55"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="749.18,-145.83 752.14,-139.03 745.58,-142.49 749.18,-145.83"/>
+<text text-anchor="middle" x="664" y="-213.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- kurslar -->
+<g id="g2_node7" class="node">
+<title>kurslar</title>
+<g id="g2_a_node7"><a xlink:href="#kurslar" xlink:title="kurslar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M784.5,-275C784.5,-275 752.5,-275 752.5,-275 746.5,-275 740.5,-269 740.5,-263 740.5,-263 740.5,-251 740.5,-251 740.5,-245 746.5,-239 752.5,-239 752.5,-239 784.5,-239 784.5,-239 790.5,-239 796.5,-245 796.5,-251 796.5,-251 796.5,-263 796.5,-263 796.5,-269 790.5,-275 784.5,-275"/>
+<text text-anchor="middle" x="768.5" y="-254.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kurslar</text>
+</a>
+</g>
+</g>
+<!-- course_questions&#45;&gt;kurslar -->
+<g id="g2_edge8" class="edge">
+<title>course_questions&#45;&gt;kurslar</title>
+<path fill="none" stroke="#6c8d89" d="M607.69,-237.02C647.43,-241.99 699.44,-248.49 733.16,-252.71"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="733.23,-255.19 740.48,-253.62 733.84,-250.32 733.23,-255.19"/>
+<text text-anchor="middle" x="664" y="-248.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">course_id</text>
+</g>
+<!-- course_answer_votes -->
+<g id="g2_node4" class="node">
+<title>course_answer_votes</title>
+<g id="g2_a_node4"><a xlink:href="#course_answer_votes" xlink:title="course_answer_votes">
+<path fill="#11564f" stroke="#0d6961" d="M134.5,-159C134.5,-159 22.5,-159 22.5,-159 16.5,-159 10.5,-153 10.5,-147 10.5,-147 10.5,-135 10.5,-135 10.5,-129 16.5,-123 22.5,-123 22.5,-123 134.5,-123 134.5,-123 140.5,-123 146.5,-129 146.5,-135 146.5,-135 146.5,-147 146.5,-147 146.5,-153 140.5,-159 134.5,-159"/>
+<text text-anchor="middle" x="78.5" y="-138.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_answer_votes</text>
+</a>
+</g>
+</g>
+<!-- course_answer_votes&#45;&gt;course_answers -->
+<g id="g2_edge3" class="edge">
+<title>course_answer_votes&#45;&gt;course_answers</title>
+<path fill="none" stroke="#6c8d89" d="M146.8,-151.33C184.51,-157.12 231.12,-164.28 267.49,-169.86"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="267.33,-172.32 274.62,-170.96 268.07,-167.47 267.33,-172.32"/>
+<text text-anchor="middle" x="214" y="-167.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">answer_id</text>
+</g>
+<!-- course_answer_votes&#45;&gt;kullanicilar -->
+<g id="g2_edge4" class="edge">
+<title>course_answer_votes&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M146.72,-139.05C286.48,-134.98 605.18,-125.72 722.81,-122.3"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="723,-124.74 729.93,-122.09 722.86,-119.85 723,-124.74"/>
+<text text-anchor="middle" x="436" y="-133.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- course_experiences -->
+<g id="g2_node5" class="node">
+<title>course_experiences</title>
+<g id="g2_a_node5"><a xlink:href="#course_experiences" xlink:title="course_experiences">
+<path fill="#11564f" stroke="#0d6961" d="M602,-74C602,-74 499,-74 499,-74 493,-74 487,-68 487,-62 487,-62 487,-50 487,-50 487,-44 493,-38 499,-38 499,-38 602,-38 602,-38 608,-38 614,-44 614,-50 614,-50 614,-62 614,-62 614,-68 608,-74 602,-74"/>
+<text text-anchor="middle" x="550.5" y="-53.2" font-family="DejaVu Sans" font-size="11.00" fill="white">course_experiences</text>
+</a>
+</g>
+</g>
+<!-- course_experiences&#45;&gt;kullanicilar -->
+<g id="g2_edge6" class="edge">
+<title>course_experiences&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M614.02,-72.41C637.62,-78.82 664.63,-86.45 689,-94 700.06,-97.43 711.91,-101.36 722.96,-105.15"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="722.31,-107.51 729.72,-107.48 723.9,-102.88 722.31,-107.51"/>
+<text text-anchor="middle" x="664" y="-96.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- course_experiences&#45;&gt;kullanicilar -->
+<g id="g2_edge7" class="edge">
+<title>course_experiences&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M614.23,-52.9C638.22,-53.56 665.45,-56.6 689,-65 709.05,-72.15 728.54,-86.01 743.09,-98.15"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="741.7,-100.18 748.61,-102.87 744.88,-96.46 741.7,-100.18"/>
+<text text-anchor="middle" x="664" y="-67.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">verified_by</text>
+</g>
+<!-- course_offerings -->
+<g id="g2_node6" class="node">
+<title>course_offerings</title>
+<g id="g2_a_node6"><a xlink:href="#course_offerings" xlink:title="course_offerings">
+<path fill="#e6f4f1" stroke="#0d6961" d="M811,-36C811,-36 726,-36 726,-36 720,-36 714,-30 714,-24 714,-24 714,-12 714,-12 714,-6 720,0 726,0 726,0 811,0 811,0 817,0 823,-6 823,-12 823,-12 823,-24 823,-24 823,-30 817,-36 811,-36"/>
+<text text-anchor="middle" x="768.5" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">course_offerings</text>
+</a>
+</g>
+</g>
+<!-- course_experiences&#45;&gt;course_offerings -->
+<g id="g2_edge5" class="edge">
+<title>course_experiences&#45;&gt;course_offerings</title>
+<path fill="none" stroke="#6c8d89" d="M584.51,-37.84C600.46,-30.08 620.19,-21.91 639,-18 660.78,-13.47 685.09,-12.47 706.66,-12.94"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="706.79,-15.4 713.86,-13.15 706.94,-10.5 706.79,-15.4"/>
+<text text-anchor="middle" x="664" y="-20.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">offering_id</text>
+</g>
+<!-- peer_description_reviews -->
+<g id="g2_node8" class="node">
+<title>peer_description_reviews</title>
+<g id="g2_a_node8"><a xlink:href="#peer_description_reviews" xlink:title="peer_description_reviews">
+<path fill="#11564f" stroke="#0d6961" d="M145,-256C145,-256 12,-256 12,-256 6,-256 0,-250 0,-244 0,-244 0,-232 0,-232 0,-226 6,-220 12,-220 12,-220 145,-220 145,-220 151,-220 157,-226 157,-232 157,-232 157,-244 157,-244 157,-250 151,-256 145,-256"/>
+<text text-anchor="middle" x="78.5" y="-235.2" font-family="DejaVu Sans" font-size="11.00" fill="white">peer_description_reviews</text>
+</a>
+</g>
+</g>
+<!-- ders_aciklamalari -->
+<g id="g2_node9" class="node">
+<title>ders_aciklamalari</title>
+<g id="g2_a_node9"><a xlink:href="#ders_aciklamalari" xlink:title="ders_aciklamalari">
+<path fill="#e6f4f1" stroke="#0d6961" d="M373,-256C373,-256 283,-256 283,-256 277,-256 271,-250 271,-244 271,-244 271,-232 271,-232 271,-226 277,-220 283,-220 283,-220 373,-220 373,-220 379,-220 385,-226 385,-232 385,-232 385,-244 385,-244 385,-250 379,-256 373,-256"/>
+<text text-anchor="middle" x="328" y="-235.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">ders_aciklamalari</text>
+</a>
+</g>
+</g>
+<!-- peer_description_reviews&#45;&gt;ders_aciklamalari -->
+<g id="g2_edge10" class="edge">
+<title>peer_description_reviews&#45;&gt;ders_aciklamalari</title>
+<path fill="none" stroke="#6c8d89" d="M157.13,-238C191.4,-238 231.17,-238 263.61,-238"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="263.84,-240.45 270.84,-238 263.84,-235.55 263.84,-240.45"/>
+<text text-anchor="middle" x="214" y="-240.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">description_id</text>
+</g>
+<!-- peer_resource_details -->
+<g id="g2_node10" class="node">
+<title>peer_resource_details</title>
+<g id="g2_a_node10"><a xlink:href="#peer_resource_details" xlink:title="peer_resource_details">
+<path fill="#11564f" stroke="#0d6961" d="M136,-315C136,-315 21,-315 21,-315 15,-315 9,-309 9,-303 9,-303 9,-291 9,-291 9,-285 15,-279 21,-279 21,-279 136,-279 136,-279 142,-279 148,-285 148,-291 148,-291 148,-303 148,-303 148,-309 142,-315 136,-315"/>
+<text text-anchor="middle" x="78.5" y="-294.2" font-family="DejaVu Sans" font-size="11.00" fill="white">peer_resource_details</text>
+</a>
+</g>
+</g>
+<!-- kaynaklar -->
+<g id="g2_node11" class="node">
+<title>kaynaklar</title>
+<g id="g2_a_node11"><a xlink:href="#kaynaklar" xlink:title="kaynaklar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M352,-315C352,-315 304,-315 304,-315 298,-315 292,-309 292,-303 292,-303 292,-291 292,-291 292,-285 298,-279 304,-279 304,-279 352,-279 352,-279 358,-279 364,-285 364,-291 364,-291 364,-303 364,-303 364,-309 358,-315 352,-315"/>
+<text text-anchor="middle" x="328" y="-294.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kaynaklar</text>
+</a>
+</g>
+</g>
+<!-- peer_resource_details&#45;&gt;kaynaklar -->
+<g id="g2_edge11" class="edge">
+<title>peer_resource_details&#45;&gt;kaynaklar</title>
+<path fill="none" stroke="#6c8d89" d="M148.11,-297C191.84,-297 247.1,-297 284.55,-297"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="284.79,-299.45 291.79,-297 284.79,-294.55 284.79,-299.45"/>
+<text text-anchor="middle" x="214" y="-299.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">resource_id</text>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="area3">Community and moderation</h2><a href="#top">Back to index</a><section><svg width="535pt" height="320pt"
+ viewBox="0.00 0.00 535.00 320.02" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g3_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 316.02)">
+<title>ER</title>
+<!-- community_posts -->
+<g id="g3_node1" class="node">
+<title>community_posts</title>
+<g id="g3_a_node1"><a xlink:href="#community_posts" xlink:title="community_posts">
+<path fill="#11564f" stroke="#0d6961" d="M292,-205.02C292,-205.02 201,-205.02 201,-205.02 195,-205.02 189,-199.02 189,-193.02 189,-193.02 189,-181.02 189,-181.02 189,-175.02 195,-169.02 201,-169.02 201,-169.02 292,-169.02 292,-169.02 298,-169.02 304,-175.02 304,-181.02 304,-181.02 304,-193.02 304,-193.02 304,-199.02 298,-205.02 292,-205.02"/>
+<text text-anchor="middle" x="246.5" y="-184.22" font-family="DejaVu Sans" font-size="11.00" fill="white">community_posts</text>
+</a>
+</g>
+</g>
+<!-- kullanicilar -->
+<g id="g3_node2" class="node">
+<title>kullanicilar</title>
+<g id="g3_a_node2"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M500.5,-100.02C500.5,-100.02 447.5,-100.02 447.5,-100.02 441.5,-100.02 435.5,-94.02 435.5,-88.02 435.5,-88.02 435.5,-76.02 435.5,-76.02 435.5,-70.02 441.5,-64.02 447.5,-64.02 447.5,-64.02 500.5,-64.02 500.5,-64.02 506.5,-64.02 512.5,-70.02 512.5,-76.02 512.5,-76.02 512.5,-88.02 512.5,-88.02 512.5,-94.02 506.5,-100.02 500.5,-100.02"/>
+<text text-anchor="middle" x="474" y="-79.22" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- community_posts&#45;&gt;kullanicilar -->
+<g id="g3_edge1" class="edge">
+<title>community_posts&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M290.73,-169C320.54,-156.35 360.96,-138.77 396,-122.02 408.16,-116.21 421.22,-109.58 433.07,-103.41"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="434.44,-105.45 439.51,-100.04 432.17,-101.11 434.44,-105.45"/>
+<text text-anchor="middle" x="362.5" y="-153.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- post_categories -->
+<g id="g3_node3" class="node">
+<title>post_categories</title>
+<g id="g3_a_node3"><a xlink:href="#post_categories" xlink:title="post_categories">
+<path fill="#11564f" stroke="#0d6961" d="M515,-194.02C515,-194.02 433,-194.02 433,-194.02 427,-194.02 421,-188.02 421,-182.02 421,-182.02 421,-170.02 421,-170.02 421,-164.02 427,-158.02 433,-158.02 433,-158.02 515,-158.02 515,-158.02 521,-158.02 527,-164.02 527,-170.02 527,-170.02 527,-182.02 527,-182.02 527,-188.02 521,-194.02 515,-194.02"/>
+<text text-anchor="middle" x="474" y="-173.22" font-family="DejaVu Sans" font-size="11.00" fill="white">post_categories</text>
+</a>
+</g>
+</g>
+<!-- community_posts&#45;&gt;post_categories -->
+<g id="g3_edge2" class="edge">
+<title>community_posts&#45;&gt;post_categories</title>
+<path fill="none" stroke="#6c8d89" d="M304.11,-184.26C337.49,-182.63 379.67,-180.58 413.53,-178.92"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="413.75,-181.37 420.62,-178.58 413.51,-176.47 413.75,-181.37"/>
+<text text-anchor="middle" x="362.5" y="-184.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">category_id</text>
+</g>
+<!-- universiteler -->
+<g id="g3_node4" class="node">
+<title>universiteler</title>
+<g id="g3_a_node4"><a xlink:href="#universiteler" xlink:title="universiteler">
+<path fill="#e6f4f1" stroke="#0d6961" d="M506,-312.02C506,-312.02 442,-312.02 442,-312.02 436,-312.02 430,-306.02 430,-300.02 430,-300.02 430,-288.02 430,-288.02 430,-282.02 436,-276.02 442,-276.02 442,-276.02 506,-276.02 506,-276.02 512,-276.02 518,-282.02 518,-288.02 518,-288.02 518,-300.02 518,-300.02 518,-306.02 512,-312.02 506,-312.02"/>
+<text text-anchor="middle" x="474" y="-291.22" font-family="DejaVu Sans" font-size="11.00" fill="#153634">universiteler</text>
+</a>
+</g>
+</g>
+<!-- community_posts&#45;&gt;universiteler -->
+<g id="g3_edge3" class="edge">
+<title>community_posts&#45;&gt;universiteler</title>
+<path fill="none" stroke="#6c8d89" d="M277.64,-205.11C292.82,-213.95 311.65,-224.49 329,-233.02 359.79,-248.17 395.27,-263.23 423.3,-274.59"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="422.49,-276.91 429.9,-277.25 424.32,-272.36 422.49,-276.91"/>
+<text text-anchor="middle" x="362.5" y="-264.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">university_id</text>
+</g>
+<!-- bolumler -->
+<g id="g3_node5" class="node">
+<title>bolumler</title>
+<g id="g3_a_node5"><a xlink:href="#bolumler" xlink:title="bolumler">
+<path fill="#e6f4f1" stroke="#0d6961" d="M495.5,-253.02C495.5,-253.02 452.5,-253.02 452.5,-253.02 446.5,-253.02 440.5,-247.02 440.5,-241.02 440.5,-241.02 440.5,-229.02 440.5,-229.02 440.5,-223.02 446.5,-217.02 452.5,-217.02 452.5,-217.02 495.5,-217.02 495.5,-217.02 501.5,-217.02 507.5,-223.02 507.5,-229.02 507.5,-229.02 507.5,-241.02 507.5,-241.02 507.5,-247.02 501.5,-253.02 495.5,-253.02"/>
+<text text-anchor="middle" x="474" y="-232.22" font-family="DejaVu Sans" font-size="11.00" fill="#153634">bolumler</text>
+</a>
+</g>
+</g>
+<!-- community_posts&#45;&gt;bolumler -->
+<g id="g3_edge4" class="edge">
+<title>community_posts&#45;&gt;bolumler</title>
+<path fill="none" stroke="#6c8d89" d="M304.11,-199.07C344.47,-207.67 397.72,-219 433.55,-226.63"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="433.11,-229.04 440.47,-228.1 434.13,-224.25 433.11,-229.04"/>
+<text text-anchor="middle" x="362.5" y="-220.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">department_id</text>
+</g>
+<!-- content_reports -->
+<g id="g3_node6" class="node">
+<title>content_reports</title>
+<g id="g3_a_node6"><a xlink:href="#content_reports" xlink:title="content_reports">
+<path fill="#11564f" stroke="#0d6961" d="M287.5,-63.02C287.5,-63.02 205.5,-63.02 205.5,-63.02 199.5,-63.02 193.5,-57.02 193.5,-51.02 193.5,-51.02 193.5,-39.02 193.5,-39.02 193.5,-33.02 199.5,-27.02 205.5,-27.02 205.5,-27.02 287.5,-27.02 287.5,-27.02 293.5,-27.02 299.5,-33.02 299.5,-39.02 299.5,-39.02 299.5,-51.02 299.5,-51.02 299.5,-57.02 293.5,-63.02 287.5,-63.02"/>
+<text text-anchor="middle" x="246.5" y="-42.22" font-family="DejaVu Sans" font-size="11.00" fill="white">content_reports</text>
+</a>
+</g>
+</g>
+<!-- content_reports&#45;&gt;kullanicilar -->
+<g id="g3_edge5" class="edge">
+<title>content_reports&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M299.52,-53.56C338.42,-59.94 391.06,-68.58 428.12,-74.66"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="428.02,-77.12 435.32,-75.84 428.81,-72.29 428.02,-77.12"/>
+<text text-anchor="middle" x="362.5" y="-71.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reporter_id</text>
+</g>
+<!-- content_reports&#45;&gt;kullanicilar -->
+<g id="g3_edge6" class="edge">
+<title>content_reports&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M299.68,-39.4C328.44,-37.7 364.58,-37.87 396,-45.02 410.04,-48.22 424.5,-54.31 437.05,-60.65"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="436.09,-62.91 443.43,-63.97 438.35,-58.56 436.09,-62.91"/>
+<text text-anchor="middle" x="362.5" y="-47.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- post_comments -->
+<g id="g3_node7" class="node">
+<title>post_comments</title>
+<g id="g3_a_node7"><a xlink:href="#post_comments" xlink:title="post_comments">
+<path fill="#11564f" stroke="#0d6961" d="M94,-136.02C94,-136.02 12,-136.02 12,-136.02 6,-136.02 0,-130.02 0,-124.02 0,-124.02 0,-112.02 0,-112.02 0,-106.02 6,-100.02 12,-100.02 12,-100.02 94,-100.02 94,-100.02 100,-100.02 106,-106.02 106,-112.02 106,-112.02 106,-124.02 106,-124.02 106,-130.02 100,-136.02 94,-136.02"/>
+<text text-anchor="middle" x="53" y="-115.22" font-family="DejaVu Sans" font-size="11.00" fill="white">post_comments</text>
+</a>
+</g>
+</g>
+<!-- post_comments&#45;&gt;community_posts -->
+<g id="g3_edge7" class="edge">
+<title>post_comments&#45;&gt;community_posts</title>
+<path fill="none" stroke="#6c8d89" d="M104.31,-136.15C130.26,-145.5 162.01,-156.94 188.82,-166.6"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="188.11,-168.95 195.52,-169.02 189.77,-164.34 188.11,-168.95"/>
+<text text-anchor="middle" x="147.5" y="-158.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">post_id</text>
+</g>
+<!-- post_comments&#45;&gt;kullanicilar -->
+<g id="g3_edge8" class="edge">
+<title>post_comments&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M106.22,-113.54C189.21,-106.41 349.79,-92.61 428.01,-85.89"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="428.55,-88.3 435.31,-85.26 428.13,-83.42 428.55,-88.3"/>
+<text text-anchor="middle" x="246.5" y="-107.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- post_reactions -->
+<g id="g3_node8" class="node">
+<title>post_reactions</title>
+<g id="g3_a_node8"><a xlink:href="#post_reactions" xlink:title="post_reactions">
+<path fill="#11564f" stroke="#0d6961" d="M90.5,-40.02C90.5,-40.02 15.5,-40.02 15.5,-40.02 9.5,-40.02 3.5,-34.02 3.5,-28.02 3.5,-28.02 3.5,-16.02 3.5,-16.02 3.5,-10.02 9.5,-4.02 15.5,-4.02 15.5,-4.02 90.5,-4.02 90.5,-4.02 96.5,-4.02 102.5,-10.02 102.5,-16.02 102.5,-16.02 102.5,-28.02 102.5,-28.02 102.5,-34.02 96.5,-40.02 90.5,-40.02"/>
+<text text-anchor="middle" x="53" y="-19.22" font-family="DejaVu Sans" font-size="11.00" fill="white">post_reactions</text>
+</a>
+</g>
+</g>
+<!-- post_reactions&#45;&gt;community_posts -->
+<g id="g3_edge9" class="edge">
+<title>post_reactions&#45;&gt;community_posts</title>
+<path fill="none" stroke="#6c8d89" d="M75.23,-40.31C110.4,-70.62 180.7,-131.19 219.05,-164.24"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="217.57,-166.19 224.47,-168.9 220.77,-162.48 217.57,-166.19"/>
+<text text-anchor="middle" x="147.5" y="-116.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">post_id</text>
+</g>
+<!-- post_reactions&#45;&gt;kullanicilar -->
+<g id="g3_edge10" class="edge">
+<title>post_reactions&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M102.66,-12.42C153.24,-3.9 234.56,5.66 304,-5.02 346.37,-11.54 357.06,-16.1 396,-34.02 411.64,-41.22 427.95,-51.02 441.52,-59.89"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="440.36,-62.06 447.55,-63.88 443.07,-57.97 440.36,-62.06"/>
+<text text-anchor="middle" x="246.5" y="-7.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- post_tags -->
+<g id="g3_node9" class="node">
+<title>post_tags</title>
+<g id="g3_a_node9"><a xlink:href="#post_tags" xlink:title="post_tags">
+<path fill="#11564f" stroke="#0d6961" d="M77,-205.02C77,-205.02 29,-205.02 29,-205.02 23,-205.02 17,-199.02 17,-193.02 17,-193.02 17,-181.02 17,-181.02 17,-175.02 23,-169.02 29,-169.02 29,-169.02 77,-169.02 77,-169.02 83,-169.02 89,-175.02 89,-181.02 89,-181.02 89,-193.02 89,-193.02 89,-199.02 83,-205.02 77,-205.02"/>
+<text text-anchor="middle" x="53" y="-184.22" font-family="DejaVu Sans" font-size="11.00" fill="white">post_tags</text>
+</a>
+</g>
+</g>
+<!-- post_tags&#45;&gt;community_posts -->
+<g id="g3_edge11" class="edge">
+<title>post_tags&#45;&gt;community_posts</title>
+<path fill="none" stroke="#6c8d89" d="M89.12,-187.02C114.91,-187.02 150.67,-187.02 181.49,-187.02"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="181.8,-189.47 188.8,-187.02 181.8,-184.57 181.8,-189.47"/>
+<text text-anchor="middle" x="147.5" y="-189.82" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">post_id</text>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="area4">Professional mentorship</h2><a href="#top">Back to index</a><section><svg width="1416pt" height="315pt"
+ viewBox="0.00 0.00 1416.00 315.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g4_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 311)">
+<title>ER</title>
+<!-- mentorship_applications -->
+<g id="g4_node1" class="node">
+<title>mentorship_applications</title>
+<g id="g4_a_node1"><a xlink:href="#mentorship_applications" xlink:title="mentorship_applications">
+<path fill="#11564f" stroke="#0d6961" d="M905,-120C905,-120 777,-120 777,-120 771,-120 765,-114 765,-108 765,-108 765,-96 765,-96 765,-90 771,-84 777,-84 777,-84 905,-84 905,-84 911,-84 917,-90 917,-96 917,-96 917,-108 917,-108 917,-114 911,-120 905,-120"/>
+<text text-anchor="middle" x="841" y="-99.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_applications</text>
+</a>
+</g>
+</g>
+<!-- mentorship_cycles -->
+<g id="g4_node2" class="node">
+<title>mentorship_cycles</title>
+<g id="g4_a_node2"><a xlink:href="#mentorship_cycles" xlink:title="mentorship_cycles">
+<path fill="#11564f" stroke="#0d6961" d="M1160.5,-154C1160.5,-154 1063.5,-154 1063.5,-154 1057.5,-154 1051.5,-148 1051.5,-142 1051.5,-142 1051.5,-130 1051.5,-130 1051.5,-124 1057.5,-118 1063.5,-118 1063.5,-118 1160.5,-118 1160.5,-118 1166.5,-118 1172.5,-124 1172.5,-130 1172.5,-130 1172.5,-142 1172.5,-142 1172.5,-148 1166.5,-154 1160.5,-154"/>
+<text text-anchor="middle" x="1112" y="-133.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_cycles</text>
+</a>
+</g>
+</g>
+<!-- mentorship_applications&#45;&gt;mentorship_cycles -->
+<g id="g4_edge1" class="edge">
+<title>mentorship_applications&#45;&gt;mentorship_cycles</title>
+<path fill="none" stroke="#6c8d89" d="M917.29,-111.52C957.09,-116.55 1005.53,-122.67 1044.02,-127.53"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1043.83,-129.98 1051.08,-128.43 1044.44,-125.12 1043.83,-129.98"/>
+<text text-anchor="middle" x="970" y="-124.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">cycle_id</text>
+</g>
+<!-- student_professional_profiles -->
+<g id="g4_node3" class="node">
+<title>student_professional_profiles</title>
+<g id="g4_a_node3"><a xlink:href="#student_professional_profiles" xlink:title="student_professional_profiles">
+<path fill="#11564f" stroke="#0d6961" d="M1189,-36C1189,-36 1035,-36 1035,-36 1029,-36 1023,-30 1023,-24 1023,-24 1023,-12 1023,-12 1023,-6 1029,0 1035,0 1035,0 1189,0 1189,0 1195,0 1201,-6 1201,-12 1201,-12 1201,-24 1201,-24 1201,-30 1195,-36 1189,-36"/>
+<text text-anchor="middle" x="1112" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="white">student_professional_profiles</text>
+</a>
+</g>
+</g>
+<!-- mentorship_applications&#45;&gt;student_professional_profiles -->
+<g id="g4_edge2" class="edge">
+<title>mentorship_applications&#45;&gt;student_professional_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M875.47,-83.96C894.53,-74.28 919.11,-62.77 942,-55 965.43,-47.04 991.27,-40.38 1015.56,-34.99"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1016.38,-37.32 1022.7,-33.44 1015.34,-32.53 1016.38,-37.32"/>
+<text text-anchor="middle" x="970" y="-57.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">student_id</text>
+</g>
+<!-- kullanicilar -->
+<g id="g4_node4" class="node">
+<title>kullanicilar</title>
+<g id="g4_a_node4"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M1381.5,-238C1381.5,-238 1328.5,-238 1328.5,-238 1322.5,-238 1316.5,-232 1316.5,-226 1316.5,-226 1316.5,-214 1316.5,-214 1316.5,-208 1322.5,-202 1328.5,-202 1328.5,-202 1381.5,-202 1381.5,-202 1387.5,-202 1393.5,-208 1393.5,-214 1393.5,-214 1393.5,-226 1393.5,-226 1393.5,-232 1387.5,-238 1381.5,-238"/>
+<text text-anchor="middle" x="1355" y="-217.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- mentorship_applications&#45;&gt;kullanicilar -->
+<g id="g4_edge3" class="edge">
+<title>mentorship_applications&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M917.33,-85.81C991.72,-73.23 1107.58,-62.9 1201,-96 1257.13,-115.89 1307.7,-166.11 1334.3,-196.18"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1332.53,-197.89 1338.98,-201.55 1336.22,-194.67 1332.53,-197.89"/>
+<text text-anchor="middle" x="1112" y="-98.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- mentorship_cycles&#45;&gt;kullanicilar -->
+<g id="g4_edge9" class="edge">
+<title>mentorship_cycles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M1166.55,-154.15C1177.93,-158.04 1189.87,-162.14 1201,-166 1237.62,-178.7 1279.07,-193.35 1309.58,-204.18"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1308.9,-206.54 1316.31,-206.57 1310.54,-201.92 1308.9,-206.54"/>
+<text text-anchor="middle" x="1251.5" y="-194.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">created_by</text>
+</g>
+<!-- student_profiles -->
+<g id="g4_node12" class="node">
+<title>student_profiles</title>
+<g id="g4_a_node12"><a xlink:href="#student_profiles" xlink:title="student_profiles">
+<path fill="#e6f4f1" stroke="#0d6961" d="M1396,-36C1396,-36 1314,-36 1314,-36 1308,-36 1302,-30 1302,-24 1302,-24 1302,-12 1302,-12 1302,-6 1308,0 1314,0 1314,0 1396,0 1396,0 1402,0 1408,-6 1408,-12 1408,-12 1408,-24 1408,-24 1408,-30 1402,-36 1396,-36"/>
+<text text-anchor="middle" x="1355" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">student_profiles</text>
+</a>
+</g>
+</g>
+<!-- student_professional_profiles&#45;&gt;student_profiles -->
+<g id="g4_edge15" class="edge">
+<title>student_professional_profiles&#45;&gt;student_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M1201.03,-18C1232.27,-18 1266.65,-18 1294.89,-18"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1294.94,-20.45 1301.94,-18 1294.94,-15.55 1294.94,-20.45"/>
+<text text-anchor="middle" x="1251.5" y="-20.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- mentorship_assignments -->
+<g id="g4_node5" class="node">
+<title>mentorship_assignments</title>
+<g id="g4_a_node5"><a xlink:href="#mentorship_assignments" xlink:title="mentorship_assignments">
+<path fill="#11564f" stroke="#0d6961" d="M640,-230C640,-230 508,-230 508,-230 502,-230 496,-224 496,-218 496,-218 496,-206 496,-206 496,-200 502,-194 508,-194 508,-194 640,-194 640,-194 646,-194 652,-200 652,-206 652,-206 652,-218 652,-218 652,-224 646,-230 640,-230"/>
+<text text-anchor="middle" x="574" y="-209.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_assignments</text>
+</a>
+</g>
+</g>
+<!-- mentorship_assignments&#45;&gt;mentorship_applications -->
+<g id="g4_edge4" class="edge">
+<title>mentorship_assignments&#45;&gt;mentorship_applications</title>
+<path fill="none" stroke="#6c8d89" d="M618.46,-193.96C665.54,-174.42 740.52,-143.29 790.01,-122.75"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="790.99,-125 796.51,-120.05 789.11,-120.47 790.99,-125"/>
+<text text-anchor="middle" x="708.5" y="-168.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">application_id</text>
+</g>
+<!-- mentorship_assignments&#45;&gt;kullanicilar -->
+<g id="g4_edge6" class="edge">
+<title>mentorship_assignments&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M652.12,-218.68C686.62,-221.31 727.82,-223.94 765,-225 958.7,-230.5 1007.25,-228.17 1201,-225 1237.41,-224.41 1278.67,-223.01 1309.16,-221.85"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1309.38,-224.29 1316.28,-221.58 1309.19,-219.4 1309.38,-224.29"/>
+<text text-anchor="middle" x="970" y="-230.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">assigned_by</text>
+</g>
+<!-- mentorship_cohorts -->
+<g id="g4_node6" class="node">
+<title>mentorship_cohorts</title>
+<g id="g4_a_node6"><a xlink:href="#mentorship_cohorts" xlink:title="mentorship_cohorts">
+<path fill="#11564f" stroke="#0d6961" d="M892.5,-213C892.5,-213 789.5,-213 789.5,-213 783.5,-213 777.5,-207 777.5,-201 777.5,-201 777.5,-189 777.5,-189 777.5,-183 783.5,-177 789.5,-177 789.5,-177 892.5,-177 892.5,-177 898.5,-177 904.5,-183 904.5,-189 904.5,-189 904.5,-201 904.5,-201 904.5,-207 898.5,-213 892.5,-213"/>
+<text text-anchor="middle" x="841" y="-192.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_cohorts</text>
+</a>
+</g>
+</g>
+<!-- mentorship_assignments&#45;&gt;mentorship_cohorts -->
+<g id="g4_edge5" class="edge">
+<title>mentorship_assignments&#45;&gt;mentorship_cohorts</title>
+<path fill="none" stroke="#6c8d89" d="M652,-207.06C689.25,-204.67 733.64,-201.82 769.94,-199.49"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="770.25,-201.93 777.08,-199.04 769.94,-197.04 770.25,-201.93"/>
+<text text-anchor="middle" x="708.5" y="-207.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">cohort_id</text>
+</g>
+<!-- mentorship_cohorts&#45;&gt;mentorship_cycles -->
+<g id="g4_edge7" class="edge">
+<title>mentorship_cohorts&#45;&gt;mentorship_cycles</title>
+<path fill="none" stroke="#6c8d89" d="M904.73,-181.24C946.64,-172.05 1001.7,-159.97 1044.4,-150.61"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1045.09,-152.96 1051.41,-149.07 1044.04,-148.18 1045.09,-152.96"/>
+<text text-anchor="middle" x="970" y="-174.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">cycle_id</text>
+</g>
+<!-- mentor_profiles -->
+<g id="g4_node7" class="node">
+<title>mentor_profiles</title>
+<g id="g4_a_node7"><a xlink:href="#mentor_profiles" xlink:title="mentor_profiles">
+<path fill="#e6f4f1" stroke="#0d6961" d="M1152,-213C1152,-213 1072,-213 1072,-213 1066,-213 1060,-207 1060,-201 1060,-201 1060,-189 1060,-189 1060,-183 1066,-177 1072,-177 1072,-177 1152,-177 1152,-177 1158,-177 1164,-183 1164,-189 1164,-189 1164,-201 1164,-201 1164,-207 1158,-213 1152,-213"/>
+<text text-anchor="middle" x="1112" y="-192.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">mentor_profiles</text>
+</a>
+</g>
+</g>
+<!-- mentorship_cohorts&#45;&gt;mentor_profiles -->
+<g id="g4_edge8" class="edge">
+<title>mentorship_cohorts&#45;&gt;mentor_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M904.73,-195C949.44,-195 1009.1,-195 1052.76,-195"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1052.9,-197.45 1059.9,-195 1052.9,-192.55 1052.9,-197.45"/>
+<text text-anchor="middle" x="970" y="-197.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">mentor_id</text>
+</g>
+<!-- mentorship_questions -->
+<g id="g4_node8" class="node">
+<title>mentorship_questions</title>
+<g id="g4_a_node8"><a xlink:href="#mentorship_questions" xlink:title="mentorship_questions">
+<path fill="#11564f" stroke="#0d6961" d="M371,-245C371,-245 256,-245 256,-245 250,-245 244,-239 244,-233 244,-233 244,-221 244,-221 244,-215 250,-209 256,-209 256,-209 371,-209 371,-209 377,-209 383,-215 383,-221 383,-221 383,-233 383,-233 383,-239 377,-245 371,-245"/>
+<text text-anchor="middle" x="313.5" y="-224.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_questions</text>
+</a>
+</g>
+</g>
+<!-- mentorship_questions&#45;&gt;mentorship_assignments -->
+<g id="g4_edge10" class="edge">
+<title>mentorship_questions&#45;&gt;mentorship_assignments</title>
+<path fill="none" stroke="#6c8d89" d="M383.09,-223.02C415.49,-221.14 454.46,-218.88 488.65,-216.89"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="489.02,-219.33 495.87,-216.48 488.74,-214.44 489.02,-219.33"/>
+<text text-anchor="middle" x="439.5" y="-223.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">application_id</text>
+</g>
+<!-- mentorship_reminders -->
+<g id="g4_node9" class="node">
+<title>mentorship_reminders</title>
+<g id="g4_a_node9"><a xlink:href="#mentorship_reminders" xlink:title="mentorship_reminders">
+<path fill="#11564f" stroke="#0d6961" d="M633,-120C633,-120 515,-120 515,-120 509,-120 503,-114 503,-108 503,-108 503,-96 503,-96 503,-90 509,-84 515,-84 515,-84 633,-84 633,-84 639,-84 645,-90 645,-96 645,-96 645,-108 645,-108 645,-114 639,-120 633,-120"/>
+<text text-anchor="middle" x="574" y="-99.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_reminders</text>
+</a>
+</g>
+</g>
+<!-- mentorship_reminders&#45;&gt;mentorship_applications -->
+<g id="g4_edge11" class="edge">
+<title>mentorship_reminders&#45;&gt;mentorship_applications</title>
+<path fill="none" stroke="#6c8d89" d="M645.32,-102C679.82,-102 721.59,-102 757.59,-102"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="757.7,-104.45 764.7,-102 757.7,-99.55 757.7,-104.45"/>
+<text text-anchor="middle" x="708.5" y="-104.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">application_id</text>
+</g>
+<!-- mentorship_responses -->
+<g id="g4_node10" class="node">
+<title>mentorship_responses</title>
+<g id="g4_a_node10"><a xlink:href="#mentorship_responses" xlink:title="mentorship_responses">
+<path fill="#11564f" stroke="#0d6961" d="M130,-307C130,-307 12,-307 12,-307 6,-307 0,-301 0,-295 0,-295 0,-283 0,-283 0,-277 6,-271 12,-271 12,-271 130,-271 130,-271 136,-271 142,-277 142,-283 142,-283 142,-295 142,-295 142,-301 136,-307 130,-307"/>
+<text text-anchor="middle" x="71" y="-286.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_responses</text>
+</a>
+</g>
+</g>
+<!-- mentorship_responses&#45;&gt;kullanicilar -->
+<g id="g4_edge13" class="edge">
+<title>mentorship_responses&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M142.23,-291.68C190.19,-293.28 255.18,-295 312.5,-295 312.5,-295 312.5,-295 1113,-295 1185.82,-295 1265.66,-263.39 1312.71,-241.22"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="1313.87,-243.38 1319.13,-238.16 1311.76,-238.96 1313.87,-243.38"/>
+<text text-anchor="middle" x="708.5" y="-297.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">author_id</text>
+</g>
+<!-- mentorship_responses&#45;&gt;mentorship_questions -->
+<g id="g4_edge12" class="edge">
+<title>mentorship_responses&#45;&gt;mentorship_questions</title>
+<path fill="none" stroke="#6c8d89" d="M141.89,-270.98C171.67,-263.31 206.49,-254.33 236.87,-246.5"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="237.52,-248.86 243.69,-244.74 236.3,-244.12 237.52,-248.86"/>
+<text text-anchor="middle" x="193" y="-265.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">question_id</text>
+</g>
+<!-- mentorship_reviews -->
+<g id="g4_node11" class="node">
+<title>mentorship_reviews</title>
+<g id="g4_a_node11"><a xlink:href="#mentorship_reviews" xlink:title="mentorship_reviews">
+<path fill="#11564f" stroke="#0d6961" d="M123.5,-245C123.5,-245 18.5,-245 18.5,-245 12.5,-245 6.5,-239 6.5,-233 6.5,-233 6.5,-221 6.5,-221 6.5,-215 12.5,-209 18.5,-209 18.5,-209 123.5,-209 123.5,-209 129.5,-209 135.5,-215 135.5,-221 135.5,-221 135.5,-233 135.5,-233 135.5,-239 129.5,-245 123.5,-245"/>
+<text text-anchor="middle" x="71" y="-224.2" font-family="DejaVu Sans" font-size="11.00" fill="white">mentorship_reviews</text>
+</a>
+</g>
+</g>
+<!-- mentorship_reviews&#45;&gt;mentorship_questions -->
+<g id="g4_edge14" class="edge">
+<title>mentorship_reviews&#45;&gt;mentorship_questions</title>
+<path fill="none" stroke="#6c8d89" d="M135.5,-227C166.55,-227 204.16,-227 236.7,-227"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="236.99,-229.45 243.99,-227 236.99,-224.55 236.99,-229.45"/>
+<text text-anchor="middle" x="193" y="-229.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">question_id</text>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="area5">Industry partnerships</h2><a href="#top">Back to index</a><section><svg width="745pt" height="648pt"
+ viewBox="0.00 0.00 745.00 648.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="g5_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 644)">
+<title>ER</title>
+<!-- company_audit_events -->
+<g id="g5_node1" class="node">
+<title>company_audit_events</title>
+<g id="g5_a_node1"><a xlink:href="#company_audit_events" xlink:title="company_audit_events">
+<path fill="#11564f" stroke="#0d6961" d="M501,-398C501,-398 380,-398 380,-398 374,-398 368,-392 368,-386 368,-386 368,-374 368,-374 368,-368 374,-362 380,-362 380,-362 501,-362 501,-362 507,-362 513,-368 513,-374 513,-374 513,-386 513,-386 513,-392 507,-398 501,-398"/>
+<text text-anchor="middle" x="440.5" y="-377.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_audit_events</text>
+</a>
+</g>
+</g>
+<!-- companies -->
+<g id="g5_node2" class="node">
+<title>companies</title>
+<g id="g5_a_node2"><a xlink:href="#companies" xlink:title="companies">
+<path fill="#11564f" stroke="#0d6961" d="M712,-172C712,-172 658,-172 658,-172 652,-172 646,-166 646,-160 646,-160 646,-148 646,-148 646,-142 652,-136 658,-136 658,-136 712,-136 712,-136 718,-136 724,-142 724,-148 724,-148 724,-160 724,-160 724,-166 718,-172 712,-172"/>
+<text text-anchor="middle" x="685" y="-151.2" font-family="DejaVu Sans" font-size="11.00" fill="white">companies</text>
+</a>
+</g>
+</g>
+<!-- company_audit_events&#45;&gt;companies -->
+<g id="g5_edge1" class="edge">
+<title>company_audit_events&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M513.38,-375.29C545.53,-369.86 581.97,-358.69 608,-336 655.44,-294.66 673.93,-218.9 680.59,-179.43"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="683.09,-179.34 681.77,-172.04 678.25,-178.57 683.09,-179.34"/>
+<text text-anchor="middle" x="573" y="-370.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- kullanicilar -->
+<g id="g5_node3" class="node">
+<title>kullanicilar</title>
+<g id="g5_a_node3"><a xlink:href="#kullanicilar" xlink:title="kullanicilar">
+<path fill="#e6f4f1" stroke="#0d6961" d="M711.5,-457C711.5,-457 658.5,-457 658.5,-457 652.5,-457 646.5,-451 646.5,-445 646.5,-445 646.5,-433 646.5,-433 646.5,-427 652.5,-421 658.5,-421 658.5,-421 711.5,-421 711.5,-421 717.5,-421 723.5,-427 723.5,-433 723.5,-433 723.5,-445 723.5,-445 723.5,-451 717.5,-457 711.5,-457"/>
+<text text-anchor="middle" x="685" y="-436.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">kullanicilar</text>
+</a>
+</g>
+</g>
+<!-- company_audit_events&#45;&gt;kullanicilar -->
+<g id="g5_edge2" class="edge">
+<title>company_audit_events&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M513.09,-383.7C542.91,-386.6 577.61,-391.78 608,-401 621.34,-405.05 635.19,-411.29 647.36,-417.55"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="646.22,-419.72 653.56,-420.81 648.5,-415.38 646.22,-419.72"/>
+<text text-anchor="middle" x="573" y="-403.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">actor_id</text>
+</g>
+<!-- company_audit_events&#45;&gt;kullanicilar -->
+<g id="g5_edge3" class="edge">
+<title>company_audit_events&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M491.7,-398.09C506.49,-403.03 522.79,-408.09 538,-412 571.6,-420.63 610.23,-427.65 639.31,-432.37"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="639.19,-434.83 646.49,-433.52 639.96,-429.99 639.19,-434.83"/>
+<text text-anchor="middle" x="573" y="-428.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">target_user_id</text>
+</g>
+<!-- company_cohort_sponsorships -->
+<g id="g5_node4" class="node">
+<title>company_cohort_sponsorships</title>
+<g id="g5_a_node4"><a xlink:href="#company_cohort_sponsorships" xlink:title="company_cohort_sponsorships">
+<path fill="#11564f" stroke="#0d6961" d="M175,-95C175,-95 12,-95 12,-95 6,-95 0,-89 0,-83 0,-83 0,-71 0,-71 0,-65 6,-59 12,-59 12,-59 175,-59 175,-59 181,-59 187,-65 187,-71 187,-71 187,-83 187,-83 187,-89 181,-95 175,-95"/>
+<text text-anchor="middle" x="93.5" y="-74.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_cohort_sponsorships</text>
+</a>
+</g>
+</g>
+<!-- company_cohort_sponsorships&#45;&gt;kullanicilar -->
+<g id="g5_edge6" class="edge">
+<title>company_cohort_sponsorships&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M97.5,-95.12C106.3,-142.84 136.37,-273.35 212,-347 329.9,-461.8 546.07,-454.36 639.28,-444.86"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="639.61,-447.29 646.31,-444.11 639.1,-442.42 639.61,-447.29"/>
+<text text-anchor="middle" x="440.5" y="-451.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">created_by</text>
+</g>
+<!-- mentorship_cohorts -->
+<g id="g5_node5" class="node">
+<title>mentorship_cohorts</title>
+<g id="g5_a_node5"><a xlink:href="#mentorship_cohorts" xlink:title="mentorship_cohorts">
+<path fill="#e6f4f1" stroke="#0d6961" d="M492,-36C492,-36 389,-36 389,-36 383,-36 377,-30 377,-24 377,-24 377,-12 377,-12 377,-6 383,0 389,0 389,0 492,0 492,0 498,0 504,-6 504,-12 504,-12 504,-24 504,-24 504,-30 498,-36 492,-36"/>
+<text text-anchor="middle" x="440.5" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">mentorship_cohorts</text>
+</a>
+</g>
+</g>
+<!-- company_cohort_sponsorships&#45;&gt;mentorship_cohorts -->
+<g id="g5_edge4" class="edge">
+<title>company_cohort_sponsorships&#45;&gt;mentorship_cohorts</title>
+<path fill="none" stroke="#6c8d89" d="M187.41,-61.11C244.9,-51.28 317.5,-38.86 370.01,-29.88"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="370.47,-32.29 376.95,-28.7 369.64,-27.46 370.47,-32.29"/>
+<text text-anchor="middle" x="277.5" y="-58.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">cohort_id</text>
+</g>
+<!-- company_mentors -->
+<g id="g5_node6" class="node">
+<title>company_mentors</title>
+<g id="g5_a_node6"><a xlink:href="#company_mentors" xlink:title="company_mentors">
+<path fill="#11564f" stroke="#0d6961" d="M488.5,-95C488.5,-95 392.5,-95 392.5,-95 386.5,-95 380.5,-89 380.5,-83 380.5,-83 380.5,-71 380.5,-71 380.5,-65 386.5,-59 392.5,-59 392.5,-59 488.5,-59 488.5,-59 494.5,-59 500.5,-65 500.5,-71 500.5,-71 500.5,-83 500.5,-83 500.5,-89 494.5,-95 488.5,-95"/>
+<text text-anchor="middle" x="440.5" y="-74.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_mentors</text>
+</a>
+</g>
+</g>
+<!-- company_cohort_sponsorships&#45;&gt;company_mentors -->
+<g id="g5_edge5" class="edge">
+<title>company_cohort_sponsorships&#45;&gt;company_mentors</title>
+<path fill="none" stroke="#6c8d89" d="M187.41,-77C246.02,-77 320.34,-77 373.06,-77"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="373.35,-79.45 380.35,-77 373.35,-74.55 373.35,-79.45"/>
+<text text-anchor="middle" x="277.5" y="-79.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id, mentor_user_id</text>
+</g>
+<!-- company_mentors&#45;&gt;companies -->
+<g id="g5_edge7" class="edge">
+<title>company_mentors&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M500.81,-64.35C533.67,-60.13 574.53,-59.63 608,-74 634.37,-85.32 655.9,-110.78 669.23,-129.96"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="667.31,-131.51 673.26,-135.94 671.38,-128.77 667.31,-131.51"/>
+<text text-anchor="middle" x="573" y="-76.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- mentor_profiles -->
+<g id="g5_node7" class="node">
+<title>mentor_profiles</title>
+<g id="g5_a_node7"><a xlink:href="#mentor_profiles" xlink:title="mentor_profiles">
+<path fill="#e6f4f1" stroke="#0d6961" d="M725,-39C725,-39 645,-39 645,-39 639,-39 633,-33 633,-27 633,-27 633,-15 633,-15 633,-9 639,-3 645,-3 645,-3 725,-3 725,-3 731,-3 737,-9 737,-15 737,-15 737,-27 737,-27 737,-33 731,-39 725,-39"/>
+<text text-anchor="middle" x="685" y="-18.2" font-family="DejaVu Sans" font-size="11.00" fill="#153634">mentor_profiles</text>
+</a>
+</g>
+</g>
+<!-- company_mentors&#45;&gt;mentor_profiles -->
+<g id="g5_edge8" class="edge">
+<title>company_mentors&#45;&gt;mentor_profiles</title>
+<path fill="none" stroke="#6c8d89" d="M494.06,-58.83C500.67,-55.64 507.16,-52.04 513,-48 526.46,-38.7 523.01,-27.55 538,-21 565.19,-9.12 598.03,-8.11 625.68,-10.5"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="625.75,-12.97 632.96,-11.22 626.23,-8.09 625.75,-12.97"/>
+<text text-anchor="middle" x="573" y="-23.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">mentor_user_id</text>
+</g>
+<!-- company_mentor_details -->
+<g id="g5_node8" class="node">
+<title>company_mentor_details</title>
+<g id="g5_a_node8"><a xlink:href="#company_mentor_details" xlink:title="company_mentor_details">
+<path fill="#11564f" stroke="#0d6961" d="M159.5,-518C159.5,-518 27.5,-518 27.5,-518 21.5,-518 15.5,-512 15.5,-506 15.5,-506 15.5,-494 15.5,-494 15.5,-488 21.5,-482 27.5,-482 27.5,-482 159.5,-482 159.5,-482 165.5,-482 171.5,-488 171.5,-494 171.5,-494 171.5,-506 171.5,-506 171.5,-512 165.5,-518 159.5,-518"/>
+<text text-anchor="middle" x="93.5" y="-497.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_mentor_details</text>
+</a>
+</g>
+</g>
+<!-- company_mentor_details&#45;&gt;kullanicilar -->
+<g id="g5_edge10" class="edge">
+<title>company_mentor_details&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M171.78,-507.26C273.68,-514.5 457.64,-519.43 608,-479 622.73,-475.04 637.81,-467.86 650.63,-460.67"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="651.88,-462.77 656.72,-457.15 649.43,-458.53 651.88,-462.77"/>
+<text text-anchor="middle" x="440.5" y="-513.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">invited_by</text>
+</g>
+<!-- company_mentor_details&#45;&gt;kullanicilar -->
+<g id="g5_edge11" class="edge">
+<title>company_mentor_details&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M160.9,-518.01C177.48,-521.9 195.29,-525.57 212,-528 299.17,-540.69 529.73,-586.41 608,-546 641.27,-528.82 663.14,-489.61 674.54,-463.73"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="676.86,-464.54 677.35,-457.14 672.35,-462.62 676.86,-464.54"/>
+<text text-anchor="middle" x="440.5" y="-564.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- company_mentor_details&#45;&gt;company_mentors -->
+<g id="g5_edge9" class="edge">
+<title>company_mentor_details&#45;&gt;company_mentors</title>
+<path fill="none" stroke="#6c8d89" d="M106.85,-481.68C143.71,-427.54 257.23,-264.42 368,-143 381.87,-127.8 398.73,-112.12 412.6,-99.86"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="414.3,-101.62 417.95,-95.16 411.07,-97.94 414.3,-101.62"/>
+<text text-anchor="middle" x="277.5" y="-334.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id, mentor_user_id</text>
+</g>
+<!-- company_partnerships -->
+<g id="g5_node9" class="node">
+<title>company_partnerships</title>
+<g id="g5_a_node9"><a xlink:href="#company_partnerships" xlink:title="company_partnerships">
+<path fill="#11564f" stroke="#0d6961" d="M500,-267C500,-267 381,-267 381,-267 375,-267 369,-261 369,-255 369,-255 369,-243 369,-243 369,-237 375,-231 381,-231 381,-231 500,-231 500,-231 506,-231 512,-237 512,-243 512,-243 512,-255 512,-255 512,-261 506,-267 500,-267"/>
+<text text-anchor="middle" x="440.5" y="-246.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_partnerships</text>
+</a>
+</g>
+</g>
+<!-- company_partnerships&#45;&gt;companies -->
+<g id="g5_edge12" class="edge">
+<title>company_partnerships&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M478.48,-230.85C490.8,-223.33 503.74,-213.61 513,-202 532.82,-177.15 511.89,-153.12 538,-135 567.48,-114.54 608.53,-122.23 639.6,-133.35"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="639.05,-135.76 646.47,-135.92 640.77,-131.18 639.05,-135.76"/>
+<text text-anchor="middle" x="573" y="-137.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- company_partnerships&#45;&gt;kullanicilar -->
+<g id="g5_edge13" class="edge">
+<title>company_partnerships&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M512.34,-232.04C544.08,-228.47 580.47,-230.36 608,-249 663.23,-286.39 678.33,-371.12 682.45,-413.65"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="680.03,-414.07 683.08,-420.83 684.91,-413.64 680.03,-414.07"/>
+<text text-anchor="middle" x="573" y="-251.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">submitted_by</text>
+</g>
+<!-- company_partnerships&#45;&gt;kullanicilar -->
+<g id="g5_edge14" class="edge">
+<title>company_partnerships&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M512.22,-260.83C550.46,-268.38 592.89,-278.99 608,-291 647.73,-322.59 668.72,-380.54 677.99,-413.78"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="675.71,-414.75 679.89,-420.88 680.44,-413.48 675.71,-414.75"/>
+<text text-anchor="middle" x="573" y="-293.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">reviewed_by</text>
+</g>
+<!-- company_profiles -->
+<g id="g5_node10" class="node">
+<title>company_profiles</title>
+<g id="g5_a_node10"><a xlink:href="#company_profiles" xlink:title="company_profiles">
+<path fill="#11564f" stroke="#0d6961" d="M486,-190C486,-190 395,-190 395,-190 389,-190 383,-184 383,-178 383,-178 383,-166 383,-166 383,-160 389,-154 395,-154 395,-154 486,-154 486,-154 492,-154 498,-160 498,-166 498,-166 498,-178 498,-178 498,-184 492,-190 486,-190"/>
+<text text-anchor="middle" x="440.5" y="-169.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_profiles</text>
+</a>
+</g>
+</g>
+<!-- company_profiles&#45;&gt;companies -->
+<g id="g5_edge15" class="edge">
+<title>company_profiles&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M457.5,-153.94C475.11,-135.56 505.28,-108.22 538,-97 567.43,-86.91 578.49,-87.16 608,-97 628.31,-103.77 647.55,-118.32 661.6,-131.03"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="660.11,-132.99 666.91,-135.97 663.45,-129.41 660.11,-132.99"/>
+<text text-anchor="middle" x="573" y="-99.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- company_profiles&#45;&gt;kullanicilar -->
+<g id="g5_edge16" class="edge">
+<title>company_profiles&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M498.03,-180.71C539.76,-188.19 591.97,-200.12 608,-215 665.59,-268.46 679.55,-367.15 682.93,-413.58"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="680.5,-414.01 683.4,-420.84 685.39,-413.69 680.5,-414.01"/>
+<text text-anchor="middle" x="573" y="-217.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">owner_user_id</text>
+</g>
+<!-- company_rep_invites -->
+<g id="g5_node11" class="node">
+<title>company_rep_invites</title>
+<g id="g5_a_node11"><a xlink:href="#company_rep_invites" xlink:title="company_rep_invites">
+<path fill="#11564f" stroke="#0d6961" d="M495.5,-631C495.5,-631 385.5,-631 385.5,-631 379.5,-631 373.5,-625 373.5,-619 373.5,-619 373.5,-607 373.5,-607 373.5,-601 379.5,-595 385.5,-595 385.5,-595 495.5,-595 495.5,-595 501.5,-595 507.5,-601 507.5,-607 507.5,-607 507.5,-619 507.5,-619 507.5,-625 501.5,-631 495.5,-631"/>
+<text text-anchor="middle" x="440.5" y="-610.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_rep_invites</text>
+</a>
+</g>
+</g>
+<!-- company_rep_invites&#45;&gt;companies -->
+<g id="g5_edge17" class="edge">
+<title>company_rep_invites&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M485.99,-594.89C495.47,-589.9 505.02,-583.91 513,-577 568.73,-528.73 576.98,-507.89 608,-441 650.38,-349.64 672.34,-230.55 680.36,-179.28"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="682.81,-179.51 681.45,-172.22 677.96,-178.77 682.81,-179.51"/>
+<text text-anchor="middle" x="573" y="-555.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- company_rep_invites&#45;&gt;kullanicilar -->
+<g id="g5_edge18" class="edge">
+<title>company_rep_invites&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M507.56,-629.03C540.26,-633.19 578.85,-632.07 608,-613 659.02,-579.61 675.99,-503.62 681.48,-464.03"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="683.91,-464.34 682.38,-457.08 679.05,-463.71 683.91,-464.34"/>
+<text text-anchor="middle" x="573" y="-632.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+<!-- company_rep_invites&#45;&gt;kullanicilar -->
+<g id="g5_edge19" class="edge">
+<title>company_rep_invites&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M507.63,-603.52C546.89,-596.83 592.04,-586.95 608,-575 645.28,-547.08 666.79,-495.19 676.88,-464.21"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="679.33,-464.59 679.09,-457.18 674.66,-463.12 679.33,-464.59"/>
+<text text-anchor="middle" x="573" y="-599.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">invited_by</text>
+</g>
+<!-- company_users -->
+<g id="g5_node12" class="node">
+<title>company_users</title>
+<g id="g5_a_node12"><a xlink:href="#company_users" xlink:title="company_users">
+<path fill="#11564f" stroke="#0d6961" d="M480.5,-335C480.5,-335 400.5,-335 400.5,-335 394.5,-335 388.5,-329 388.5,-323 388.5,-323 388.5,-311 388.5,-311 388.5,-305 394.5,-299 400.5,-299 400.5,-299 480.5,-299 480.5,-299 486.5,-299 492.5,-305 492.5,-311 492.5,-311 492.5,-323 492.5,-323 492.5,-329 486.5,-335 480.5,-335"/>
+<text text-anchor="middle" x="440.5" y="-314.2" font-family="DejaVu Sans" font-size="11.00" fill="white">company_users</text>
+</a>
+</g>
+</g>
+<!-- company_users&#45;&gt;companies -->
+<g id="g5_edge20" class="edge">
+<title>company_users&#45;&gt;companies</title>
+<path fill="none" stroke="#6c8d89" d="M489.27,-298.96C498.23,-293.71 506.73,-287.13 513,-279 542.56,-240.67 502.07,-205.43 538,-173 564.9,-148.72 606.79,-145.5 638.81,-147.47"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="638.73,-149.92 645.89,-148 639.09,-145.03 638.73,-149.92"/>
+<text text-anchor="middle" x="573" y="-175.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">company_id</text>
+</g>
+<!-- company_users&#45;&gt;kullanicilar -->
+<g id="g5_edge21" class="edge">
+<title>company_users&#45;&gt;kullanicilar</title>
+<path fill="none" stroke="#6c8d89" d="M492.87,-307.99C527.58,-304.53 573.25,-305.32 608,-325 642.53,-344.56 664.34,-387.05 675.33,-414.28"/>
+<polygon fill="#6c8d89" stroke="#6c8d89" points="673.07,-415.21 677.9,-420.84 677.64,-413.43 673.07,-415.21"/>
+<text text-anchor="middle" x="573" y="-327.8" font-family="DejaVu Sans" font-size="9.00" fill="#315b58">user_id</text>
+</g>
+</g>
+</svg>
+</section>
+<h2 id="dictionary">Column dictionary</h2><p>PRI indicates a primary key column. UNI and MUL are the database index markers. A dash indicates no marker. See the SQL files for composite index definitions, defaults and delete actions. JSON may appear as longtext in MariaDB.</p><nav><a href="#auth_rate_limits">auth_rate_limits</a><a href="#bolumler">bolumler</a><a href="#community_posts">community_posts</a><a href="#companies">companies</a><a href="#company_audit_events">company_audit_events</a><a href="#company_cohort_sponsorships">company_cohort_sponsorships</a><a href="#company_mentors">company_mentors</a><a href="#company_mentor_details">company_mentor_details</a><a href="#company_partnerships">company_partnerships</a><a href="#company_profiles">company_profiles</a><a href="#company_rep_invites">company_rep_invites</a><a href="#company_users">company_users</a><a href="#content_reports">content_reports</a><a href="#course_answers">course_answers</a><a href="#course_answer_votes">course_answer_votes</a><a href="#course_experiences">course_experiences</a><a href="#course_levels">course_levels</a><a href="#course_offerings">course_offerings</a><a href="#course_questions">course_questions</a><a href="#ders_aciklamalari">ders_aciklamalari</a><a href="#fakulteler">fakulteler</a><a href="#instructors">instructors</a><a href="#kaynaklar">kaynaklar</a><a href="#kaynak_oylari">kaynak_oylari</a><a href="#kullanicilar">kullanicilar</a><a href="#kurslar">kurslar</a><a href="#mentorship_applications">mentorship_applications</a><a href="#mentorship_assignments">mentorship_assignments</a><a href="#mentorship_cohorts">mentorship_cohorts</a><a href="#mentorship_cycles">mentorship_cycles</a><a href="#mentorship_eligibility">mentorship_eligibility</a><a href="#mentorship_questions">mentorship_questions</a><a href="#mentorship_reminders">mentorship_reminders</a><a href="#mentorship_responses">mentorship_responses</a><a href="#mentorship_reviews">mentorship_reviews</a><a href="#mentor_experience">mentor_experience</a><a href="#mentor_profiles">mentor_profiles</a><a href="#mentor_verifications">mentor_verifications</a><a href="#notifications">notifications</a><a href="#oturumlar">oturumlar</a><a href="#peer_description_reviews">peer_description_reviews</a><a href="#peer_resource_details">peer_resource_details</a><a href="#post_categories">post_categories</a><a href="#post_comments">post_comments</a><a href="#post_reactions">post_reactions</a><a href="#post_tags">post_tags</a><a href="#schema_migrations">schema_migrations</a><a href="#site_ayarlari">site_ayarlari</a><a href="#student_professional_profiles">student_professional_profiles</a><a href="#student_profiles">student_profiles</a><a href="#universiteler">universiteler</a><a href="#user_roles">user_roles</a><a href="#yorumlar">yorumlar</a></nav>
+<article id="auth_rate_limits"><h3>auth_rate_limits</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>scope_key</td><td><code>char(64)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>window_start</td><td><code>bigint(20)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>attempts</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="bolumler"><h3>bolumler</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>ad</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>fakulte_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#fakulteler">fakulteler.id</a></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="community_posts"><h3>community_posts</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>category_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#post_categories">post_categories.id</a></td></tr>
+<tr><td>university_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#universiteler">universiteler.id</a></td></tr>
+<tr><td>department_id</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#bolumler">bolumler.id</a></td></tr>
+<tr><td>title</td><td><code>varchar(180)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>link</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="companies"><h3>companies</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>name</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>industry</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>description</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>website</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>contact_email</td><td><code>varchar(150)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>partnership_status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;suspended&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_audit_events"><h3>company_audit_events</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>bigint(20)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>actor_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>event_type</td><td><code>varchar(60)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>target_user_id</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_cohort_sponsorships"><h3>company_cohort_sponsorships</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>cohort_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentorship_cohorts">mentorship_cohorts.id</a></td></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#company_mentors">company_mentors.company_id</a></td></tr>
+<tr><td>mentor_user_id</td><td><code>int(11)</code></td><td>–</td><td>NO</td><td><a href="#company_mentors">company_mentors.mentor_user_id</a></td></tr>
+<tr><td>company_name_at_assignment</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_mentors"><h3>company_mentors</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>mentor_user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentor_profiles">mentor_profiles.user_id</a></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_mentor_details"><h3>company_mentor_details</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#company_mentors">company_mentors.company_id</a></td></tr>
+<tr><td>mentor_user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#company_mentors">company_mentors.mentor_user_id</a></td></tr>
+<tr><td>invited_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>consent</td><td><code>enum(&#x27;pending&#x27;,&#x27;accepted&#x27;,&#x27;declined&#x27;,&#x27;withdrawn&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>offered_capacity</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>evidence_description</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>evidence_url</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>review_note</td><td><code>varchar(1000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_partnerships"><h3>company_partnerships</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>submitted_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>evidence_description</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>evidence_url</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;suspended&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>review_note</td><td><code>varchar(1000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_profiles"><h3>company_profiles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>owner_user_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>logo_url</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_rep_invites"><h3>company_rep_invites</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>invited_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;accepted&#x27;,&#x27;declined&#x27;,&#x27;revoked&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="company_users"><h3>company_users</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>company_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#companies">companies.id</a></td></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+</table></article>
+<article id="content_reports"><h3>content_reports</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>reporter_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>target_type</td><td><code>enum(&#x27;experience&#x27;,&#x27;resource&#x27;,&#x27;description&#x27;,&#x27;question&#x27;,&#x27;answer&#x27;,&#x27;post&#x27;,&#x27;comment&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>target_id</td><td><code>int(11)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>reason</td><td><code>enum(&#x27;abuse&#x27;,&#x27;misinformation&#x27;,&#x27;broken_link&#x27;,&#x27;privacy&#x27;,&#x27;spam&#x27;,&#x27;other&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>details</td><td><code>varchar(1000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;dismissed&#x27;,&#x27;actioned&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_answers"><h3>course_answers</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>question_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#course_questions">course_questions.id</a></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_answer_votes"><h3>course_answer_votes</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>answer_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#course_answers">course_answers.id</a></td></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_experiences"><h3>course_experiences</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>offering_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#course_offerings">course_offerings.id</a></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>difficulty</td><td><code>tinyint(3) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>general_experience</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>exam_experience</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>recommended_resources</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>advice</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>topics</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>common_mistakes</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>preparation_hours</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>additional_comments</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>completion_verified</td><td><code>tinyint(1)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>verified_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_levels"><h3>course_levels</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>course_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kurslar">kurslar.id</a></td></tr>
+<tr><td>academic_level</td><td><code>tinyint(3) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_offerings"><h3>course_offerings</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>course_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kurslar">kurslar.id</a></td></tr>
+<tr><td>instructor_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#instructors">instructors.id</a></td></tr>
+<tr><td>academic_year</td><td><code>smallint(5) unsigned</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>semester</td><td><code>enum(&#x27;fall&#x27;,&#x27;spring&#x27;,&#x27;summer&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="course_questions"><h3>course_questions</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>course_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kurslar">kurslar.id</a></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>title</td><td><code>varchar(180)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="ders_aciklamalari"><h3>ders_aciklamalari</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>kurs_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kurslar">kurslar.id</a></td></tr>
+<tr><td>ogrenci_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>aciklama</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="fakulteler"><h3>fakulteler</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>ad</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>universite_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#universiteler">universiteler.id</a></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="instructors"><h3>instructors</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>university_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#universiteler">universiteler.id</a></td></tr>
+<tr><td>name</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="kaynaklar"><h3>kaynaklar</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>kurs_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kurslar">kurslar.id</a></td></tr>
+<tr><td>tur</td><td><code>enum(&#x27;Media&#x27;,&#x27;Article&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>link</td><td><code>varchar(2000)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>aciklama</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>ekleyen_id</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>begeni</td><td><code>int(11)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>begenmeme</td><td><code>int(11)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="kaynak_oylari"><h3>kaynak_oylari</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>kaynak_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kaynaklar">kaynaklar.id</a></td></tr>
+<tr><td>oylayan_kimlik</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>oy_turu</td><td><code>enum(&#x27;like&#x27;,&#x27;dislike&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="kullanicilar"><h3>kullanicilar</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>ad_soyad</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>email</td><td><code>varchar(150)</code></td><td>UNI</td><td>NO</td><td></td></tr>
+<tr><td>sifre</td><td><code>varchar(255)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>rol</td><td><code>enum(&#x27;admin&#x27;,&#x27;ogrenci&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>ogrenci_no</td><td><code>varchar(50)</code></td><td>UNI</td><td>YES</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="kurslar"><h3>kurslar</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>universite_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#universiteler">universiteler.id</a></td></tr>
+<tr><td>fakulte_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#fakulteler">fakulteler.id</a></td></tr>
+<tr><td>bolum_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#bolumler">bolumler.id</a></td></tr>
+<tr><td>ders_adi</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>ders_kodu</td><td><code>varchar(50)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>sinif</td><td><code>tinyint(4)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>tur</td><td><code>enum(&#x27;zorunlu&#x27;,&#x27;secmeli&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>ders_aciklamasi</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>durum</td><td><code>enum(&#x27;beklemede&#x27;,&#x27;onaylandi&#x27;,&#x27;reddedildi&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>ekleyen_id</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>guncelleme_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="mentorship_applications"><h3>mentorship_applications</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>cycle_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentorship_cycles">mentorship_cycles.id</a></td></tr>
+<tr><td>student_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#student_professional_profiles">student_professional_profiles.user_id</a></td></tr>
+<tr><td>motivation</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;applied&#x27;,&#x27;accepted&#x27;,&#x27;matched&#x27;,&#x27;active&#x27;,&#x27;completed&#x27;,&#x27;suspended&#x27;,&#x27;rejected&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_assignments"><h3>mentorship_assignments</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>application_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentorship_applications">mentorship_applications.id</a></td></tr>
+<tr><td>cohort_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentorship_cohorts">mentorship_cohorts.id</a></td></tr>
+<tr><td>assigned_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>assigned_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_cohorts"><h3>mentorship_cohorts</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>cycle_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentorship_cycles">mentorship_cycles.id</a></td></tr>
+<tr><td>mentor_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentor_profiles">mentor_profiles.user_id</a></td></tr>
+<tr><td>name</td><td><code>varchar(150)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>specialization</td><td><code>varchar(150)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>capacity</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_cycles"><h3>mentorship_cycles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>name</td><td><code>varchar(180)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>specialization</td><td><code>varchar(150)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>start_date</td><td><code>date</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>end_date</td><td><code>date</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>question_days</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>cohort_capacity</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>response_business_days</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>shared_enabled</td><td><code>tinyint(1)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;open&#x27;,&#x27;active&#x27;,&#x27;completed&#x27;,&#x27;suspended&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>created_by</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_eligibility"><h3>mentorship_eligibility</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>department_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#bolumler">bolumler.id</a></td></tr>
+<tr><td>enabled</td><td><code>tinyint(1)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_questions"><h3>mentorship_questions</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>application_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentorship_assignments">mentorship_assignments.application_id</a></td></tr>
+<tr><td>period_number</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>category</td><td><code>enum(&#x27;career&#x27;,&#x27;skills&#x27;,&#x27;project&#x27;,&#x27;internship&#x27;,&#x27;industry&#x27;,&#x27;development&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>visibility</td><td><code>enum(&#x27;private&#x27;,&#x27;shared&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>title</td><td><code>varchar(180)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>project_url</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;submitted&#x27;,&#x27;under_review&#x27;,&#x27;clarification_requested&#x27;,&#x27;answered&#x27;,&#x27;closed&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>submitted_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>due_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>answered_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="mentorship_reminders"><h3>mentorship_reminders</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>application_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentorship_applications">mentorship_applications.id</a></td></tr>
+<tr><td>kind</td><td><code>enum(&#x27;question_available&#x27;,&#x27;cycle_ending&#x27;)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>period_number</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_responses"><h3>mentorship_responses</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>question_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentorship_questions">mentorship_questions.id</a></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>kind</td><td><code>enum(&#x27;clarification_request&#x27;,&#x27;student_clarification&#x27;,&#x27;answer&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentorship_reviews"><h3>mentorship_reviews</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>question_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentorship_questions">mentorship_questions.id</a></td></tr>
+<tr><td>rating</td><td><code>tinyint(3) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>feedback</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentor_experience"><h3>mentor_experience</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>mentor_user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#mentor_profiles">mentor_profiles.user_id</a></td></tr>
+<tr><td>experience</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentor_profiles"><h3>mentor_profiles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>alumni</td><td><code>tinyint(1)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>professional</td><td><code>tinyint(1)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>alumni_department_id</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#bolumler">bolumler.id</a></td></tr>
+<tr><td>graduation_year</td><td><code>smallint(5) unsigned</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>professional_title</td><td><code>varchar(150)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>employer</td><td><code>varchar(150)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>industry</td><td><code>varchar(100)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>expertise</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>languages</td><td><code>varchar(250)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>interests</td><td><code>text</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>availability</td><td><code>varchar(250)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>verification_status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="mentor_verifications"><h3>mentor_verifications</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>mentor_user_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#mentor_profiles">mentor_profiles.user_id</a></td></tr>
+<tr><td>evidence_url</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>evidence_description</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="notifications"><h3>notifications</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>bigint(20)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>event_type</td><td><code>varchar(80)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>payload</td><td><code>longtext</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>read_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="oturumlar"><h3>oturumlar</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>kullanici_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>token</td><td><code>varchar(255)</code></td><td>UNI</td><td>NO</td><td></td></tr>
+<tr><td>son_kullanim</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="peer_description_reviews"><h3>peer_description_reviews</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>description_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#ders_aciklamalari">ders_aciklamalari.id</a></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="peer_resource_details"><h3>peer_resource_details</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>resource_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kaynaklar">kaynaklar.id</a></td></tr>
+<tr><td>kind</td><td><code>enum(&#x27;video&#x27;,&#x27;article&#x27;,&#x27;website&#x27;,&#x27;document&#x27;,&#x27;exercise&#x27;,&#x27;other&#x27;)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>title</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="post_categories"><h3>post_categories</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>slug</td><td><code>varchar(60)</code></td><td>UNI</td><td>NO</td><td></td></tr>
+<tr><td>label_en</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>label_tr</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="post_comments"><h3>post_comments</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>post_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#community_posts">community_posts.id</a></td></tr>
+<tr><td>author_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>body</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;,&#x27;hidden&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="post_reactions"><h3>post_reactions</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>post_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#community_posts">community_posts.id</a></td></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>created_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="post_tags"><h3>post_tags</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>post_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#community_posts">community_posts.id</a></td></tr>
+<tr><td>tag</td><td><code>varchar(50)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="schema_migrations"><h3>schema_migrations</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>version</td><td><code>varchar(100)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>checksum</td><td><code>char(64)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>applied_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="site_ayarlari"><h3>site_ayarlari</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>anahtar</td><td><code>varchar(100)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>deger</td><td><code>varchar(500)</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="student_professional_profiles"><h3>student_professional_profiles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#student_profiles">student_profiles.user_id</a></td></tr>
+<tr><td>interests</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>skills</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>career_field</td><td><code>varchar(150)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>goals</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>language</td><td><code>varchar(80)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>availability</td><td><code>varchar(250)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>linkedin</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>github</td><td><code>varchar(2000)</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="student_profiles"><h3>student_profiles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>department_id</td><td><code>int(11)</code></td><td>MUL</td><td>NO</td><td><a href="#bolumler">bolumler.id</a></td></tr>
+<tr><td>academic_year</td><td><code>tinyint(3) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>revision</td><td><code>int(10) unsigned</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>review_status</td><td><code>enum(&#x27;pending&#x27;,&#x27;approved&#x27;,&#x27;rejected&#x27;)</code></td><td>MUL</td><td>NO</td><td></td></tr>
+<tr><td>reviewed_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>reviewed_at</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+<tr><td>updated_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="universiteler"><h3>universiteler</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>ad</td><td><code>varchar(200)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>sehir</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+<article id="user_roles"><h3>user_roles</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>user_id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>role</td><td><code>enum(&#x27;alumni_mentor&#x27;,&#x27;professional_mentor&#x27;,&#x27;company_representative&#x27;)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>granted_by</td><td><code>int(11)</code></td><td>MUL</td><td>YES</td><td><a href="#kullanicilar">kullanicilar.id</a></td></tr>
+<tr><td>granted_at</td><td><code>datetime</code></td><td>–</td><td>NO</td><td></td></tr>
+</table></article>
+<article id="yorumlar"><h3>yorumlar</h3><a href="#dictionary">All tables</a><table><tr><th>Column</th><th>Type</th><th>Index</th><th>Nullable</th><th>References</th></tr>
+<tr><td>id</td><td><code>int(11)</code></td><td>PRI</td><td>NO</td><td></td></tr>
+<tr><td>kullanici_adi</td><td><code>varchar(100)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>puan</td><td><code>tinyint(4)</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>yorum</td><td><code>text</code></td><td>–</td><td>NO</td><td></td></tr>
+<tr><td>olusturma_tarihi</td><td><code>datetime</code></td><td>–</td><td>YES</td><td></td></tr>
+</table></article>
+</html>
