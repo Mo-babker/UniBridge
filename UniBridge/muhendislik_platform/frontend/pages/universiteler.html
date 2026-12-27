@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üniversiteleri Keşfet - Mühendislik Eğitim Platformu</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/unibridge.css"></head>
+<body class="ub-app" data-page-title="Universities" data-title-tr="Üniversiteler" data-title-en="Universities">
+    <a class="ub-skip" href="#ub-main" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
+<header class="ub-header"><div class="ub-head-inner"><a href="../index.html" class="ub-brand"><span class="ub-brand-mark" aria-hidden="true">U</span>UniBridge</a>
+<nav id="ub-main-nav" class="ub-main-nav" aria-label="Main navigation">
+<a href="search.html"  data-tr="Keşfet" data-en="Explore">Keşfet</a><a href="peer.html" aria-current="page"  data-tr="Akademik Ağ" data-en="Peer Knowledge">Akademik Ağ</a><a href="mentorship.html"  data-tr="Mentorluk" data-en="Mentorship">Mentorluk</a><a href="industry.html"  data-tr="Sektör Ortakları" data-en="Industry Partners">Sektör Ortakları</a>
+</nav><div class="ub-tools"><div class="ub-lang"><button type="button" class="lang-btn ub-lang-btn" data-lang="tr" aria-label="Türkçe">TR</button><button type="button" class="lang-btn ub-lang-btn" data-lang="en" aria-label="English">EN</button></div><button type="button" id="themeToggle" class="ub-tool" aria-label="Toggle theme"><span id="themeIcon" aria-hidden="true">☾</span></button><a id="ub-notifications" class="ub-tool" href="notifications.html" hidden><span aria-hidden="true">●</span><span data-tr="Bildirimler" data-en="Inbox">Bildirimler</span><span id="ub-unread" class="ub-unread" hidden></span></a><a id="peer-account" class="ub-account" href="giris.html" data-tr="Giriş yap" data-en="Sign in">Giriş yap</a><button id="logout" class="ub-tool" type="button" hidden><span data-tr="Çıkış" data-en="Logout">Çıkış</span></button></div>
+<button id="ub-menu-toggle" class="ub-menu-toggle" type="button" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="ub-main-nav">☰</button></div><div class="ub-subnav-wrap"><nav class="ub-subnav" aria-label="Section navigation"><a href="peer.html"  data-tr="Dersleri Keşfet" data-en="Explore Courses">Dersleri Keşfet</a><a href="peer-community.html"  data-tr="Akademik Topluluk" data-en="Academic Community">Akademik Topluluk</a><a href="peer-my.html"  data-tr="Katkılarım" data-en="My Contributions">Katkılarım</a><a href="universiteler.html" aria-current="page"  data-tr="Üniversiteler" data-en="Universities">Üniversiteler</a><a href="ogrenci.html"  data-tr="Ders Yönetimim" data-en="My Courses">Ders Yönetimim</a></nav></div></header>
+
+    <main id="ub-main" class="main-content">
+        <a href="peer.html" class="btn btn-primary" data-tr="Ders deneyimleri ve sorular" data-en="Course experiences and questions">Ders deneyimleri ve sorular</a>
+        <div class="page-header">
+            <h1 data-tr="Üniversiteleri Keşfet" data-en="Explore Universities">Üniversiteleri Keşfet</h1>
+            <p data-tr="Tüm üniversitelerdeki mühendislik kurslarını keşfedin" data-en="Discover engineering courses across all universities">Tüm üniversitelerdeki mühendislik kurslarını keşfedin</p>
+        </div>
+
+        <div class="universities-page">
+            <aside class="sidebar-filters">
+                <div class="filter-section">
+                    <h3 class="filter-title" data-tr="Üniversite" data-en="University">Üniversite</h3>
+                    <select class="form-select" id="filterUniversity">
+                        <option value="" data-tr="Tüm Üniversiteler" data-en="All Universities">Tüm Üniversiteler</option>
+                    </select>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title" data-tr="Fakülte" data-en="Faculty">Fakülte</h3>
+                    <select class="form-select" id="filterFaculty">
+                        <option value="" data-tr="Tüm Fakülteler" data-en="All Faculties">Tüm Fakülteler</option>
+                    </select>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title" data-tr="Bölüm" data-en="Department">Bölüm</h3>
+                    <select class="form-select" id="filterDepartment">
+                        <option value="" data-tr="Tüm Bölümler" data-en="All Departments">Tüm Bölümler</option>
+                    </select>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title" data-tr="Sınıf" data-en="Year">Sınıf</h3>
+                    <div class="filter-group">
+                        <label class="filter-checkbox">
+                            <input type="radio" name="year" value=""> Tümü
+                        </label>
+                        <label class="filter-checkbox">
+                            <input type="radio" name="year" value="1"> 1. Sınıf
+                        </label>
+                        <label class="filter-checkbox">
+                            <input type="radio" name="year" value="2"> 2. Sınıf
+                        </label>
+                        <label class="filter-checkbox">
+                            <input type="radio" name="year" value="3"> 3. Sınıf
+                        </label>
+                        <label class="filter-checkbox">
+                            <input type="radio" name="year" value="4"> 4. Sınıf
+                        </label>
+                        <label class="filter-checkbox"><input type="radio" name="year" value="5"> 5. Sınıf</label>
+                        <label class="filter-checkbox"><input type="radio" name="year" value="6"> 6. Sınıf</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title" data-tr="Ders Türü" data-en="Course Type">Ders Türü</h3>
+                    <div class="filter-group">
+                        <label class="filter-checkbox">
+                            <input type="checkbox" name="type" value="zorunlu"> Zorunlu
+                        </label>
+                        <label class="filter-checkbox">
+                            <input type="checkbox" name="type" value="secmeli"> Seçmeli
+                        </label>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="courses-main">
+                <div class="search-bar">
+                    <input type="text" class="search-input" id="searchInput" data-tr-placeholder="Ders adı veya kodu ile ara..." data-en-placeholder="Search by course name or code...">
+                    <button class="btn btn-primary" onclick="applyFilters()" data-tr="Ara" data-en="Search">Ara</button>
+                </div>
+
+                <div class="courses-list" id="coursesList"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="ub-footer"><div class="ub-footer-inner"><a class="ub-brand" href="../index.html"><span class="ub-brand-mark" aria-hidden="true">U</span>UniBridge</a><nav aria-label="Footer navigation"><a href="universiteler.html"  data-tr="Üniversiteler" data-en="Universities">Üniversiteler</a><a href="yorumlar.html"  data-tr="Yorumlar" data-en="Reviews">Yorumlar</a><a href="iletisim.html"  data-tr="İletişim" data-en="Contact">İletişim</a><a href="company-dashboard.html"  data-tr="İş ortağı ol" data-en="Become a partner">İş ortağı ol</a></nav><span>© 2026 UniBridge</span></div></footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/language.js"></script>
+    <script>
+        // Filtre ve kurs listeleme - API tabanlı
+        document.addEventListener('DOMContentLoaded', async function() {
+            await populateFilters();
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const universityFromUrl = urlParams.get('university');
+
+            if (universityFromUrl) {
+                document.getElementById('filterUniversity').value = universityFromUrl;
+                await populateFacultiesByUniversity(parseInt(universityFromUrl));
+            }
+
+            await applyFilters();
+
+            document.getElementById('searchInput').addEventListener('keyup', function(e) {
+                if (e.key === 'Enter') applyFilters();
+            });
+            document.getElementById('searchInput').addEventListener('input', function() {
+                applyFilters();
+            });
+        });
+
+        async function populateFilters() {
+            const universities = await getUniversities();
+            const uniSelect = document.getElementById('filterUniversity');
+            universities.forEach(uni => {
+                const option = document.createElement('option');
+                option.value = uni.id;
+                option.textContent = uni.name;
+                uniSelect.appendChild(option);
+            });
+
+            // Tüm fakülteleri yükle
+            const faculties = await getAllFaculties();
+            const facultySelect = document.getElementById('filterFaculty');
+            facultySelect.innerHTML = '<option value="">Tüm Fakülteler</option>';
+            faculties.forEach(f => {
+                const opt = document.createElement('option');
+                opt.value = f.id;
+                opt.textContent = f.name;
+                facultySelect.appendChild(opt);
+            });
+
+            // Tüm bölümleri yükle
+            const departments = await getAllDepartments();
+            const deptSelect = document.getElementById('filterDepartment');
+            deptSelect.innerHTML = '<option value="">Tüm Bölümler</option>';
+            departments.forEach(d => {
+                const opt = document.createElement('option');
+                opt.value = d.id;
+                opt.textContent = d.name;
+                deptSelect.appendChild(opt);
+            });
+        }
+
+        async function populateFacultiesByUniversity(universityId) {
+            const facultySelect = document.getElementById('filterFaculty');
+            facultySelect.innerHTML = '<option value="">Tüm Fakülteler</option>';
+            if (!universityId) {
+                const faculties = await getAllFaculties();
+                faculties.forEach(f => {
+                    const opt = document.createElement('option');
+                    opt.value = f.id;
+                    opt.textContent = f.name;
+                    facultySelect.appendChild(opt);
+                });
+                return;
+            }
+            const faculties = await getFacultiesByUniversity(universityId);
+            faculties.forEach(f => {
+                const opt = document.createElement('option');
+                opt.value = f.id;
+                opt.textContent = f.name;
+                facultySelect.appendChild(opt);
+            });
+        }
+
+        async function populateDepartmentsByFaculty(facultyId) {
+            const deptSelect = document.getElementById('filterDepartment');
+            deptSelect.innerHTML = '<option value="">Tüm Bölümler</option>';
+            if (!facultyId) {
+                const departments = await getAllDepartments();
+                departments.forEach(d => {
+                    const opt = document.createElement('option');
+                    opt.value = d.id;
+                    opt.textContent = d.name;
+                    deptSelect.appendChild(opt);
+                });
+                return;
+            }
+            const departments = await getDepartmentsByFaculty(facultyId);
+            departments.forEach(d => {
+                const opt = document.createElement('option');
+                opt.value = d.id;
+                opt.textContent = d.name;
+                deptSelect.appendChild(opt);
+            });
+        }
+
+        document.getElementById('filterUniversity').addEventListener('change', async function() {
+            const universityId = this.value ? parseInt(this.value) : null;
+            await populateFacultiesByUniversity(universityId);
+            await populateDepartmentsByFaculty(null);
+            applyFilters();
+        });
+
+        document.getElementById('filterFaculty').addEventListener('change', async function() {
+            const facultyId = this.value ? parseInt(this.value) : null;
+            await populateDepartmentsByFaculty(facultyId);
+            applyFilters();
+        });
+
+        document.getElementById('filterDepartment').addEventListener('change', function() {
+            applyFilters();
+        });
+
+        async function applyFilters() {
+            const container = document.getElementById('coursesList');
+            container.innerHTML = '<div class="alert">Kurslar yükleniyor...</div>';
+
+            const filters = {
+                universityId: parseInt(document.getElementById('filterUniversity').value) || null,
+                facultyId: parseInt(document.getElementById('filterFaculty').value) || null,
+                departmentId: parseInt(document.getElementById('filterDepartment').value) || null,
+                year: parseInt(document.querySelector('input[name="year"]:checked')?.value) || null,
+                type: document.querySelector('input[name="type"]:checked')?.value || null,
+                search: document.getElementById('searchInput').value,
+            };
+
+            const courses = await filterCourses(filters);
+            displayCourses(courses);
+        }
+
+        function displayCourses(courses) {
+            const container = document.getElementById('coursesList');
+
+            if (!courses || courses.length === 0) {
+                container.innerHTML = '<div class="alert alert-warning">Kurs bulunmuyor.</div>';
+                return;
+            }
+
+            container.innerHTML = courses.map(course => {
+                const typeClass = course.type === 'zorunlu' ? 'type-zorunlu' : 'type-secmeli';
+                const typeText = course.type === 'zorunlu' ? 'Zorunlu' : 'Seçmeli';
+                const courseName = course.courseName || course.name || 'Bilinmeyen Ders';
+                const courseCode = course.courseCode || course.code || '---';
+                const kaynak = course.kaynak_sayisi || 0;
+                const uniAdi = course.universite_adi || '';
+
+                return `
+                    <a href="ders-detay.html?id=${course.id}" class="course-card">
+                        <div class="course-code">${escapeHtml(courseCode)}</div>
+                        <div class="course-name">${escapeHtml(courseName)}</div>
+                        <div class="course-meta">${escapeHtml(uniAdi)} | ${course.year}. Sınıf | ${kaynak} Kaynak</div>
+                        <span class="course-type ${typeClass}">${typeText}</span>
+                    </a>
+                `;
+            }).join('');
+        }
+    </script>
+    <script src="../js/theme.js"></script><script src="../js/shell.js"></script>
+</body>
+</html>
