@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol - Mühendislik Eğitim Platformu</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">⚙️</span>
+                    <span class="logo-text">Mühendislik Platformu</span>
+                </a>
+                <nav class="navbar">
+                    <a href="../index.html" class="nav-link" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+                    <a href="universiteler.html" class="nav-link" data-tr="Üniversiteleri Keşfet" data-en="Explore Universities">Üniversiteleri Keşfet</a>
+                    <a href="yorumlar.html" class="nav-link" data-tr="Kullanıcı Yorumları" data-en="User Reviews">Kullanıcı Yorumları</a>
+                    <a href="iletisim.html" class="nav-link" data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                 <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="tr">Türkçe</button>
+                    <button class="lang-btn" data-lang="en">English</button>
+                </div>
+                <a href="giris.html" class="btn btn-primary" data-tr="Giriş Yap" data-en="Login">Giriş Yap</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1 data-tr="Yeni Hesap Oluştur" data-en="Create New Account">Yeni Hesap Oluştur</h1>
+                <p data-tr="Platformumuza kayıt olun" data-en="Register to our platform">Platformumuza kayıt olun</p>
+            </div>
+            
+            <div id="alertMessage"></div>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label class="form-label" for="name" data-tr="Ad Soyad" data-en="Full Name">Ad Soyad</label>
+                    <input type="text" class="form-input" id="name" name="name" required data-tr-placeholder="Adınızı ve soyadınızı girin" data-en-placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="studentId" data-tr="Öğrenci No" data-en="Student ID">Öğrenci No</label>
+                    <input type="text" class="form-input" id="studentId" name="studentId" data-tr-placeholder="Öğrenci numaranızı girin (opsiyonel)" data-en-placeholder="Enter your student ID (optional)">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="email" data-tr="E-posta" data-en="Email">E-posta</label>
+                    <input type="email" class="form-input" id="email" name="email" required data-tr-placeholder="E-posta adresinizi girin" data-en-placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="password" data-tr="Şifre" data-en="Password">Şifre</label>
+                    <input type="password" class="form-input" id="password" name="password" required minlength="10" maxlength="72" autocomplete="new-password" data-tr-placeholder="Şifrenizi girin" data-en-placeholder="Enter your password">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="confirmPassword" data-tr="Şifre Tekrar" data-en="Confirm Password">Şifre Tekrar</label>
+                    <input type="password" class="form-input" id="confirmPassword" name="confirmPassword" required minlength="10" maxlength="72" autocomplete="new-password" data-tr-placeholder="Şifrenizi tekrar girin" data-en-placeholder="Confirm your password">
+                </div>
+                
+                <button type="submit" class="form-button" data-tr="Kayıt Ol" data-en="Register">Kayıt Ol</button>
+            </form>
+            
+            <div class="auth-divider">
+                <span data-tr="veya" data-en="or">veya</span>
+            </div>
+            
+            <a href="giris.html" class="form-button secondary" data-tr="Giriş Yap" data-en="Login">Giriş Yap</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 data-tr="Hakkımızda" data-en="About Us">Hakkımızda</h3>
+                <p data-tr="Mühendislik öğrencileri için en kapsamlı eğitim platformu." data-en="The most comprehensive education platform for engineering students.">Mühendislik öğrencileri için en kapsamlı eğitim platformu.</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-tr="Hızlı Bağlantılar" data-en="Quick Links">Hızlı Bağlantılar</h3>
+                <ul class="footer-links">
+                    <li><a href="../index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                    <li><a href="universiteler.html" data-tr="Üniversiteler" data-en="Universities">Üniversiteler</a></li>
+                    <li><a href="yorumlar.html" data-tr="Yorumlar" data-en="Reviews">Yorumlar</a></li>
+                    <li><a href="iletisim.html" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                </ul>
+            
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mühendislik Eğitim Platformu. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        // Kayıt formu işlemleri - API tabanlı
+        document.getElementById('registerForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const name            = document.getElementById('name').value;
+            const studentId       = document.getElementById('studentId').value;
+            const email           = document.getElementById('email').value;
+            const password        = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const alertDiv        = document.getElementById('alertMessage');
+
+            if (password !== confirmPassword) {
+                alertDiv.innerHTML = '<div class="alert alert-error">Şifreler eşleşmiyor!</div>';
+                return;
+            }
+
+            alertDiv.innerHTML = '<div class="alert">Kayıt yapılıyor...</div>';
+
+            const result = await registerUser(name, studentId, email, password);
+
+            if (result.success) {
+                alertDiv.innerHTML = '<div class="alert alert-success">Kayıt başarılı! Yönlendiriliyorsunuz...</div>';
+                setTimeout(function() {
+                    window.location.href = 'ogrenci.html';
+                }, 1000);
+            } else {
+                alertDiv.innerHTML = `<div class="alert alert-error">${escapeHtml(result.message)}</div>`;
+            }
+        });
+    </script>
+</body>
+</html>

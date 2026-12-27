@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UniBridge | Profile Administration</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/core.css"></head>
+<body><main class="core-shell">
+<nav class="core-nav"><a href="../index.html">UniBridge</a><a href="admin.html" data-tr="Yönetici Paneli" data-en="Admin Dashboard">Yönetici Paneli</a><div class="language-switcher"><button class="lang-btn" data-lang="tr">TR</button><button class="lang-btn" data-lang="en">EN</button></div><button class="btn btn-primary" id="logout" data-tr="Çıkış Yap" data-en="Logout">Çıkış Yap</button></nav>
+<h1 style="margin-top:1.5rem" data-tr="Profiller ve Uygunluk" data-en="Profiles & Eligibility">Profiller ve Uygunluk</h1>
+<div class="core-message" id="message" role="status" aria-live="polite"></div>
+<div class="core-grid">
+<section class="core-card"><h2 data-tr="Akademik Profil İnceleme" data-en="Academic Profile Review">Akademik Profil İnceleme</h2>
+<p data-tr="Yalnızca gerçek akademik kayıtları doğruladıktan sonra onaylayın." data-en="Approve only after verifying actual academic enrollment.">Yalnızca gerçek akademik kayıtları doğruladıktan sonra onaylayın.</p>
+<div id="reviews" aria-live="polite"></div><div class="row-actions"><button id="previous" class="btn" data-tr="Önceki" data-en="Previous">Önceki</button><button id="next" class="btn" data-tr="Sonraki" data-en="Next">Sonraki</button></div></section>
+<section class="core-card"><h2 data-tr="Mentorluk Uygunluğu" data-en="Mentorship Eligibility">Mentorluk Uygunluğu</h2><p data-tr="Yalnızca onaylı teknik bölümleri etkinleştirin. Akademik ağ tüm öğrenciler için açık kalır." data-en="Enable only approved technical departments. The academic network remains open to all students.">Yalnızca onaylı teknik bölümleri etkinleştirin. Akademik ağ tüm öğrenciler için açık kalır.</p>
+<label for="filter" data-tr="Bölümü filtrele" data-en="Filter departments">Bölümü filtrele</label><input id="filter" type="search"><div id="eligibility" aria-live="polite"></div></section>
+</div></main>
+<script src="../js/api.js"></script><script src="../js/language.js"></script><script src="../js/core-admin.js"></script></body></html>

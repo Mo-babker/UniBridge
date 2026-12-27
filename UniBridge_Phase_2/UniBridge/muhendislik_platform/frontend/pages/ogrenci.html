@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Paneli - Mühendislik Eğitim Platformu</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">⚙️</span>
+                    <span class="logo-text">Mühendislik Platformu</span>
+                </a>
+                <nav class="navbar">
+                    <a href="../index.html" class="nav-link" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+                    <a href="universiteler.html" class="nav-link" data-tr="Üniversiteleri Keşfet" data-en="Explore Universities">Üniversiteleri Keşfet</a>
+                    <a href="yorumlar.html" class="nav-link" data-tr="Kullanıcı Yorumları" data-en="User Reviews">Kullanıcı Yorumları</a>
+                    <a href="iletisim.html" class="nav-link" data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="tr">Türkçe</button>
+                    <button class="lang-btn" data-lang="en">English</button>
+                </div>
+                <button class="btn btn-primary" onclick="logoutUser()" data-tr="Çıkış Yap" data-en="Logout">Çıkış Yap</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="dashboard-container">
+            <aside class="dashboard-sidebar">
+                <nav class="dashboard-nav">
+                    <button class="dashboard-nav-item active" onclick="showTab('courses')" data-tr="Kurslarım" data-en="My Courses">Kurslarım</button>
+                    <button class="dashboard-nav-item" onclick="showTab('addCourse')" data-tr="Yeni Kurs Ekle" data-en="Add New Course">Yeni Kurs Ekle</button>
+                    <a class="btn btn-primary" href="peer.html" data-tr="Akademik Bilgi Ağı" data-en="Peer Knowledge">Akademik Bilgi Ağı</a>
+                    <a class="btn btn-primary" href="peer-my.html" data-tr="Katkılarım" data-en="My Contributions">Katkılarım</a>
+                    <a class="btn btn-primary" href="profile.html" data-tr="Akademik Profil" data-en="Academic Profile">Akademik Profil</a>
+                    <button class="dashboard-nav-item" onclick="logoutUser()" data-tr="Çıkış Yap" data-en="Logout">Çıkış Yap</button>
+                </nav>
+            </aside>
+
+            <div class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1 data-tr="Öğrenci Paneli" data-en="Student Dashboard">Öğrenci Paneli</h1>
+                    <p><span data-tr="Hoş geldiniz," data-en="Welcome,">Hoş geldiniz,</span> <span id="userName"></span></p>
+                </div>
+
+                <div id="tabCourses" class="tab-content active">
+                    <h2 data-tr="Kurslarım" data-en="My Courses">Kurslarım</h2>
+                    <div class="course-list" id="myCoursesList"></div>
+                </div>
+
+                <div id="tabAddCourse" class="tab-content">
+                    <h2 data-tr="Yeni Kurs Ekle" data-en="Add New Course">Yeni Kurs Ekle</h2>
+                    <div class="form-container">
+                        <div id="courseAlert"></div>
+                        <form id="addCourseForm">
+                            <div class="form-group">
+                                <label class="form-label" for="university" data-tr="Üniversite" data-en="University">Üniversite</label>
+                                <select class="form-select" id="university" name="university" required>
+                                    <option value="" data-tr="Üniversite seçin" data-en="Select university">Üniversite seçin</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="faculty" data-tr="Fakülte" data-en="Faculty">Fakülte</label>
+                                <select class="form-select" id="faculty" name="faculty" required>
+                                    <option value="" data-tr="Fakülte seçin" data-en="Select faculty">Fakülte seçin</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="department" data-tr="Bölüm" data-en="Department">Bölüm</label>
+                                <select class="form-select" id="department" name="department" required>
+                                    <option value="" data-tr="Bölüm seçin" data-en="Select department">Bölüm seçin</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="year" data-tr="Sınıf" data-en="Year">Sınıf</label>
+                                <select class="form-select" id="year" name="year" required>
+                                    <option value="1" data-tr="1. Sınıf" data-en="1st Year">1. Sınıf</option>
+                                    <option value="2" data-tr="2. Sınıf" data-en="2nd Year">2. Sınıf</option>
+                                    <option value="3" data-tr="3. Sınıf" data-en="3rd Year">3. Sınıf</option>
+                                    <option value="4" data-tr="4. Sınıf" data-en="4th Year">4. Sınıf</option>
+                                    <option value="5" data-tr="5. Sınıf" data-en="5th Year">5. Sınıf</option>
+                                    <option value="6" data-tr="6. Sınıf" data-en="6th Year">6. Sınıf</option>
+                                    <option value="7" data-tr="7. Sınıf" data-en="7th Year">7. Sınıf</option>
+                                    <option value="8" data-tr="8. Sınıf" data-en="8th Year">8. Sınıf</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="courseName" data-tr="Ders Adı" data-en="Course Name">Ders Adı</label>
+                                <input type="text" class="form-input" id="courseName" name="courseName" required data-tr-placeholder="Ders adını girin" data-en-placeholder="Enter course name">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="courseCode" data-tr="Ders Kodu" data-en="Course Code">Ders Kodu</label>
+                                <input type="text" class="form-input" id="courseCode" name="courseCode" required data-tr-placeholder="Ders kodunu girin" data-en-placeholder="Enter course code">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="courseType" data-tr="Ders Türü" data-en="Course Type">Ders Türü</label>
+                                <select class="form-select" id="courseType" name="courseType" required>
+                                    <option value="zorunlu" data-tr="Zorunlu" data-en="Required">Zorunlu</option>
+                                    <option value="secmeli" data-tr="Seçmeli" data-en="Elective">Seçmeli</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="courseDescription" data-tr="Ders Açıklaması" data-en="Course Description">Ders Açıklaması</label>
+                                <textarea class="form-textarea" id="courseDescription" name="courseDescription" data-tr-placeholder="Bu ders ne hakkında? Genel açıklama yazın." data-en-placeholder="What is this course about? Write a general description."></textarea>
+                            </div>
+
+                            <hr style="margin: 1.5rem 0; border: 1px solid var(--tab-border);">
+                            <h3 style="margin-bottom: 1rem; color: var(--primary);">Kaynak Bilgileri</h3>
+
+                            <div class="form-group">
+                                   <label class="form-label" for="contentType" data-tr="İçerik Türü" data-en="Content Type">İçerik Türü</label>
+                                <select class="form-select" id="contentType" name="contentType">
+                                    <option value="" data-tr="Seçiniz" data-en="Select">Seçiniz</option>
+                                    <option value="medya" data-tr="Medya (Video)" data-en="Media (Video)">Medya (Video)</option>
+                                    <option value="diger" data-tr="Diğer (Makale/PDF)" data-en="Other (Article/PDF)">Diğer (Makale/PDF)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="sourceLink" data-tr="Kaynak Link" data-en="Source Link">Kaynak Link</label>
+                                <input type="url" class="form-input" id="sourceLink" name="sourceLink" data-tr-placeholder="Kaynak linkini girin" data-en-placeholder="Enter source link">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="resourceDescription" data-tr="Kaynak Açıklaması" data-en="Resource Description">Kaynak Açıklaması</label>
+                                <textarea class="form-textarea" id="resourceDescription" name="resourceDescription" data-tr-placeholder="Bu kaynak ne anlatıyor? Video/makale hakkında kısa açıklama." data-en-placeholder="What does this resource explain? Short description of the video/article."></textarea>
+                            </div>
+
+                            <button type="submit" class="form-button" data-tr="Gönder" data-en="Submit">Gönder</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- GÖREV 5: Kurs düzenleme/detay modalı -->
+    <div id="studentCourseModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="studentModalTitle">Kurs Detayları</h2>
+                <button class="modal-close" onclick="closeStudentModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="editStudentCourseForm">
+                    <input type="hidden" id="editStudentCourseId">
+                    <div id="studentModalFields">
+                        <!-- Dinamik olarak doldurulacak -->
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer" id="studentModalFooter">
+                <!-- Dinamik butonlar -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Hakkımızda</h3>
+                <p>Mühendislik öğrencileri için en kapsamlı eğitim platformu.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Ana Sayfa</a></li>
+                    <li><a href="universiteler.html">Üniversiteler</a></li>
+                    <li><a href="yorumlar.html">Yorumlar</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/language.js"></script>
+     <script src="../js/theme.js"></script>
+    <script>
+        // Sayfa yüklendiğinde kontrol et (API tabanlı)
+        document.addEventListener('DOMContentLoaded', async function() {
+            const currentUser = await refreshCurrentUser();
+
+            if (!currentUser || (currentUser.role !== 'student' && currentUser.role !== 'ogrenci')) {
+                window.location.href = 'giris.html';
+                return;
+            }
+
+            document.getElementById('userName').textContent = currentUser.name;
+
+            // Üniversite listesini API'den doldur
+            await populateUniversitySelect();
+
+            // Kullanıcı kurslarını göster
+            await displayMyCourses();
+        });
+
+        // Tab göster
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.dashboard-nav-item').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('tab' + tabName.charAt(0).toUpperCase() + tabName.slice(1)).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Üniversite seçimini API'den doldur
+        async function populateUniversitySelect() {
+            const universities = await getUniversities();
+            const select = document.getElementById('university');
+            universities.forEach(uni => {
+                const option = document.createElement('option');
+                option.value = uni.id;
+                option.textContent = uni.name;
+                select.appendChild(option);
+            });
+        }
+
+        document.getElementById('university').addEventListener('change', async function() {
+            const universityId = parseInt(this.value) || null;
+            const facultySelect = document.getElementById('faculty');
+            const deptSelect = document.getElementById('department');
+
+            facultySelect.innerHTML = '<option value="">Fakülte seçin</option>';
+            deptSelect.innerHTML = '<option value="">Bölüm seçin</option>';
+
+            if (universityId) {
+                const faculties = await getFacultiesByUniversity(universityId);
+                faculties.forEach(fac => {
+                    const opt = document.createElement('option');
+                    opt.value = fac.id;
+                    opt.textContent = fac.name;
+                    facultySelect.appendChild(opt);
+                });
+            }
+        });
+
+        document.getElementById('faculty').addEventListener('change', async function() {
+            const facultyId = parseInt(this.value) || null;
+            const deptSelect = document.getElementById('department');
+            deptSelect.innerHTML = '<option value="">Bölüm seçin</option>';
+
+            if (facultyId) {
+                const departments = await getDepartmentsByFaculty(facultyId);
+                departments.forEach(dept => {
+                    const opt = document.createElement('option');
+                    opt.value = dept.id;
+                    opt.textContent = dept.name;
+                    deptSelect.appendChild(opt);
+                });
+            }
+        });
+
+        // Kurs ekleme formu - API tabanlı
+        document.getElementById('addCourseForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const alertDiv = document.getElementById('courseAlert');
+            alertDiv.innerHTML = '<div class="alert">Gönderiliyor...</div>';
+
+            const courseData = {
+                universityId:      parseInt(document.getElementById('university').value),
+                facultyId:         parseInt(document.getElementById('faculty').value),
+                departmentId:      parseInt(document.getElementById('department').value),
+                name:              document.getElementById('courseName').value,
+                code:              document.getElementById('courseCode').value,
+                year:              parseInt(document.getElementById('year').value),
+                type:              document.getElementById('courseType').value,
+                courseDescription: document.getElementById('courseDescription').value,
+                contentType:       document.getElementById('contentType').value || null,
+                sourceLink:        document.getElementById('sourceLink').value || null,
+                resourceDescription: document.getElementById('resourceDescription').value || '',
+            };
+
+            const result = await addCourse(courseData);
+
+            if (result) {
+                alertDiv.innerHTML = result.merged
+                    ? '<div class="alert alert-success">Kaynağınız mevcut kursa başarıyla eklendi!</div>'
+                    : '<div class="alert alert-success">Kurs başarıyla gönderildi! Onay bekleniyor.</div>';
+                document.getElementById('addCourseForm').reset();
+                await displayMyCourses();
+            } else {
+                alertDiv.innerHTML = '<div class="alert alert-error">Bir hata oluştu. Lütfen tekrar deneyin.</div>';
+            }
+
+            setTimeout(() => alertDiv.innerHTML = '', 5000);
+        });
+
+        // Kullanıcının kurslarını API'den göster
+        async function displayMyCourses() {
+            const container = document.getElementById('myCoursesList');
+            container.innerHTML = '<div class="alert">Yükleniyor...</div>';
+
+            const courses = await getUserCourses();
+            const currentUser = getCachedUser();
+
+            if (courses.length === 0) {
+                container.innerHTML = '<div class="alert alert-warning">Henüz kurs eklenmedi.</div>';
+                return;
+            }
+
+            container.innerHTML = courses.map(course => {
+                const resourceCount = course.benim_kaynak_sayisi || 0;
+                let statusClass = 'status-beklemede';
+                let statusText = 'Beklemede';
+                let actionButtons = '';
+
+                if (course.status === 'onaylandi') {
+                    statusClass = 'status-onaylandi';
+                    statusText = 'Onaylandı';
+                    actionButtons = `<button class="btn-view-details" onclick="openStudentCourseModal(${course.id}, 'view')">Detayları Görüntüle</button>
+                                     <a href="ders-detay.html?id=${course.id}" class="btn-go-course">Kursu Görüntüle</a>`;
+                } else if (course.status === 'reddedildi') {
+                    statusClass = 'status-reddedildi';
+                    statusText = 'Reddedildi';
+                    actionButtons = `<a href="ders-detay.html?id=${course.id}" class="btn-go-course">Kursu Görüntüle</a>
+                                     <button class="btn-edit" onclick="openStudentCourseModal(${course.id}, 'edit')">Düzenle</button>`;
+                } else {
+                    actionButtons = `<a href="ders-detay.html?id=${course.id}" class="btn-go-course">Kursu Görüntüle</a>
+                                     <button class="btn-edit" onclick="openStudentCourseModal(${course.id}, 'edit')">Düzenle</button>`;
+                }
+
+                if (course.status !== "onaylandi" && course.ownerId !== currentUser.id) actionButtons = "";
+                return `
+                    <div class="course-item">
+                        <div class="course-info">
+                            <h3>${escapeHtml(course.courseName)} (${escapeHtml(course.courseCode)})</h3>
+                            <div class="course-meta">
+                                ${escapeHtml(course.universite_adi || '')} — ${escapeHtml(course.bolum_adi || '')}<br>
+                                ${course.year}. Sınıf | ${course.type === 'zorunlu' ? 'Zorunlu' : 'Seçmeli'} | ${resourceCount} Kaynak
+                            </div>
+                        </div>
+                        <div class="course-actions">
+                            <span class="status-badge ${statusClass}">${statusText}</span>
+                            ${actionButtons}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Öğrenci kurs modalını API'den aç
+        async function openStudentCourseModal(courseId, mode) {
+            document.getElementById('studentCourseModal').classList.add('modal-active');
+            document.getElementById('studentModalFields').innerHTML = '<div class="alert">Yükleniyor...</div>';
+
+            const course = await getCourseDetails(courseId);
+            if (!course) return;
+
+            const currentUser = getCachedUser();
+            const isDisabled = (mode === 'view' || course.status === 'onaylandi');
+
+            document.getElementById('studentModalTitle').textContent =
+                isDisabled ? 'Kurs Detayları (Salt Okunur)' : 'Kurs Düzenle';
+
+            const userResources = (course.resources || []).filter(r => r.submittedBy === currentUser.id);
+            const otherDescHTML = (course.courseDescriptions && course.courseDescriptions.length > 0) ? `
+                <h3 style="margin:1rem 0 0.5rem;">Diğer Öğrenci Açıklamaları</h3>
+                ${course.courseDescriptions.map(d => `
+                    <div style="margin-bottom:0.75rem;padding:0.75rem;background:var(--bg-color);border-radius:0.5rem;border-left:3px solid var(--primary);">
+                        <strong style="color:var(--primary);font-size:0.85rem;">${escapeHtml(d.studentName || 'Bilinmeyen')}</strong>
+                        <span style="font-size:0.75rem;color:var(--gray);float:right;">${d.date ? d.date.split('T')[0] : ''}</span>
+                        <p style="margin-top:0.25rem;font-size:0.9rem;">${escapeHtml(d.text)}</p>
+                    </div>`).join('')}
+            ` : '';
+
+            document.getElementById('studentModalFields').innerHTML = `
+                <div class="form-group">
+                    <label class="form-label">Ders Adı</label>
+                    <input type="text" class="form-input" id="modalCourseName" value="${escapeHtml(course.courseName || '')}" ${isDisabled ? 'disabled' : ''}>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Ders Kodu</label>
+                    <input type="text" class="form-input" id="modalCourseCode" value="${escapeHtml(course.courseCode || '')}" ${isDisabled ? 'disabled' : ''}>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Ders Türü</label>
+                    <select class="form-select" id="modalCourseType" ${isDisabled ? 'disabled' : ''}>
+                        <option value="zorunlu" ${course.type === 'zorunlu' ? 'selected' : ''}>Zorunlu</option>
+                        <option value="secmeli" ${course.type === 'secmeli' ? 'selected' : ''}>Seçmeli</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Sınıf</label>
+                    <select class="form-select" id="modalYear" ${isDisabled ? 'disabled' : ''}>
+                        ${[1,2,3,4,5,6,7,8].map(y => `<option value="${y}" ${course.year === y ? 'selected' : ''}>${y}. Sınıf</option>`).join('')}
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Ders Açıklaması</label>
+                    <textarea class="form-textarea" id="modalCourseDescription" ${isDisabled ? 'disabled' : ''}>${escapeHtml(course.courseDescription || '')}</textarea>
+                </div>
+                ${otherDescHTML}
+                <h3 style="margin:1rem 0 0.5rem;">Kaynaklarım</h3>
+                ${userResources.length > 0 ? userResources.map(r => `
+                    <div style="margin-bottom:1rem;padding:0.75rem;background:var(--bg-color);border-radius:0.5rem;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span class="resource-type-badge ${r.type === 'Media' ? 'badge-media' : 'badge-article'}">${r.type === 'Media' ? 'Medya' : 'Makale'}</span>
+                            ${safeHttpUrl(r.link) ? `<a href="${escapeHtml(safeHttpUrl(r.link))}" target="_blank" rel="noopener noreferrer" style="font-size:0.85rem;">Link'e Git</a>` : '<span style="font-size:0.85rem;color:var(--gray);">Link yok</span>'}
+                        </div>
+                        <p style="margin-top:0.5rem;font-size:0.9rem;">${escapeHtml(r.description || 'Açıklama yok')}</p>
+                        <small style="color:var(--gray);">👍 ${r.likes} 👎 ${r.dislikes}</small>
+                    </div>`).join('') : '<p style="color:var(--gray);">Henüz kaynak eklenmemiş.</p>'}
+            `;
+
+            const footer = document.getElementById('studentModalFooter');
+            footer.innerHTML = isDisabled
+                ? `<button class="modal-cancel" onclick="closeStudentModal()">Kapat</button>`
+                : `<button class="btn-approve" onclick="saveStudentCourseChanges(${courseId})" style="background-color:var(--primary);">Değişiklikleri Kaydet</button>
+                   <button class="modal-cancel" onclick="closeStudentModal()">İptal</button>`;
+
+            document.getElementById('editStudentCourseId').value = courseId;
+        }
+
+        // Öğrenci kurs değişikliklerini API'ye kaydet
+        async function saveStudentCourseChanges(courseId) {
+            const updatedData = {
+                courseName:        document.getElementById('modalCourseName').value,
+                courseCode:        document.getElementById('modalCourseCode').value,
+                type:              document.getElementById('modalCourseType').value,
+                year:              parseInt(document.getElementById('modalYear').value),
+                courseDescription: document.getElementById('modalCourseDescription').value,
+            };
+
+            const basari = await updateCourse(courseId, updatedData, true);
+            if (basari) {
+                showAlert('Kurs bilgileri güncellendi!', 'success');
+                await displayMyCourses();
+                closeStudentModal();
+            } else {
+                showAlert('Güncelleme başarısız.', 'error');
+            }
+        }
+
+        function closeStudentModal() {
+            document.getElementById('studentCourseModal').classList.remove('modal-active');
+        }
+    </script>
+</body>
+</html>
