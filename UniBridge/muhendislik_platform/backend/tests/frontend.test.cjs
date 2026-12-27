@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const path=require('node:path');
+function storage(){const data=new Map();return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)};}
+const ctx=vm.createContext({URL,console,localStorage:storage(),sessionStorage:storage(),document:{currentScript:{src:'http://localhost/unibridge/frontend/js/api.js'},addEventListener:()=>{}},window:{location:{pathname:'/unibridge/frontend/pages/profile.html'}}});
+vm.runInContext(fs.readFileSync(path.join(__dirname,'../../frontend/js/api.js'),'utf8'),ctx);
+const evaluate=code=>vm.runInContext(code,ctx);
+assert.equal(evaluate('API_URL'),'http://localhost/unibridge/backend/api');
+assert.equal(evaluate('escapeHtml("<img src=x onerror=alert(1)>")'),'&lt;img src=x onerror=alert(1)&gt;');
+assert.equal(evaluate('escapeHtml(\'"><\')'),'&quot;&gt;&lt;');
+assert.equal(evaluate('safeHttpUrl("javascript:alert(1)")'),'');
+assert.equal(evaluate('safeHttpUrl("https://user:pass@example.test/")'),'');
+assert.equal(evaluate('safeHttpUrl("https://example.test/resource")'),'https://example.test/resource');
+ctx.localStorage.setItem('auth_token','legacy');
+assert.equal(evaluate('tokenGetir()'),'legacy');
+assert.equal(ctx.localStorage.getItem('auth_token'),null);
+assert.equal(ctx.sessionStorage.getItem('auth_token'),'legacy');
+evaluate('tokenKaydet("fresh")');
+assert.equal(ctx.sessionStorage.getItem('auth_token'),'fresh');
+evaluate('tokenSil()');assert.equal(ctx.sessionStorage.getItem('auth_token'),null);
+console.log('PASS: URL resolution, HTML escape, unsafe URL rejection, legacy token migration, token lifecycle (11 assertions).');
