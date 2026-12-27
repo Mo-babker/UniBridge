@@ -1,5 +1,0 @@
-.env
-.env.local
-*.log
-*.sql.backup
-.DS_Store

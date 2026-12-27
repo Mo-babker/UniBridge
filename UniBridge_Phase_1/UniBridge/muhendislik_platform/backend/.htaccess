@@ -1,5 +1,0 @@
-Options -Indexes
-# Apache 2.4. No public access to database dumps, env files, or dotfiles.
-<FilesMatch "(^\.|\.(sql|env|bak|log|ini)$)">
-    Require all denied
-</FilesMatch>
