@@ -3,9 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bize Ulaşın - Mühendislik Eğitim Platformu</title>
+    <title>Bize Ulaşın - UniBridge</title>
     <link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/unibridge.css"></head>
+<link rel="stylesheet" href="../css/unibridge.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+        .contact-grid .contact-card { min-width: 0; overflow-wrap: anywhere; }
+        .contact-card .developer-photo {
+            width: 130px; height: 130px; border-radius: 50%;
+            object-fit: cover; border: 4px solid #6366f1;
+            margin-bottom: 15px; box-sizing: border-box;
+        }
+        .contact-card a.contact-info { text-decoration: underline; }
+        @media (max-width: 700px) {
+            .contact-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+    </style>
+</head>
 <body class="ub-app" data-page-title="Contact" data-title-tr="İletişim" data-title-en="Contact">
     <a class="ub-skip" href="#ub-main" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
 <header class="ub-header"><div class="ub-head-inner"><a href="../index.html" class="ub-brand"><span class="ub-brand-mark" aria-hidden="true">U</span>UniBridge</a>
@@ -17,44 +35,31 @@
     <main id="ub-main" class="main-content">
         <div class="page-header">
             <h1 data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</h1>
-            <p data-tr="Sorularınız veya önerileriniz için bizimle iletişime geçin" data-en="Contact us for your questions or suggestions">Sorularınız veya önerileriniz için bizimle iletişime geçin</p>
+            <p data-tr="Bir sorunla karşılaştıysanız hangi sayfada ne yaptığınızı ve sonucu yazın." data-en="If you encountered a problem, tell us which page you used, what you did and what happened.">Bir sorunla karşılaştıysanız hangi sayfada ne yaptığınızı ve sonucu yazın.</p>
         </div>
 
         <div class="contact-grid">
-            
             <div class="contact-card">
-                <div class="contact-icon">👨‍💻</div>
-                <h3 class="contact-title" data-tr="Geliştirici 1" data-en="Developer 1">Geliştirici 1</h3>
-                <p class="contact-info">Bashar Alzuraiqi</p>
-                <p class="contact-info">774629783aa@gmail.com</p>
+                <img class="developer-photo" src="../assets/ahmed.jpg"
+                     alt="Ahmed Abdelfattah ELOKBY" width="130" height="130">
+                <h3 class="contact-title">Ahmed Abdelfattah ELOKBY</h3>
+                <p class="contact-info" data-tr="Geliştirici" data-en="Developer">Geliştirici</p>
+                <a class="contact-info" href="mailto:ahmedelokpy46@gmail.com">ahmedelokpy46@gmail.com</a>
             </div>
-
             <div class="contact-card">
-                <div class="contact-icon">👩‍💻</div>
-                <h3 class="contact-title" data-tr="Geliştirici 2" data-en="Developer 2">Geliştirici 2</h3>
-                <p class="contact-info">Othman Faraj</p>
-                <p class="contact-info">othmanfaraj13@gmail.com</p>
+                <img class="developer-photo" src="../assets/mohamed.jpg"
+                     alt="Mohamed Babker Ahmed" width="130" height="130">
+                <h3 class="contact-title">Mohamed Babker Ahmed</h3>
+                <p class="contact-info" data-tr="Geliştirici" data-en="Developer">Geliştirici</p>
+                <a class="contact-info" href="mailto:bdaljlylm23@gmail.com">bdaljlylm23@gmail.com</a>
             </div>
-
-            <div class="contact-card">
-                <div class="contact-icon">👩‍💻</div>
-                <h3 class="contact-title" data-tr="Geliştirici 3" data-en="Developer 3">Geliştirici 3</h3>
-                <p class="contact-info">Motaz Wali</p>
-                <p class="contact-info">wali123@gmail.com</p>
-            </div>
-            
-            <div class="contact-card">
-                <div class="contact-icon">👩‍💻</div>
-                <h3 class="contact-title" data-tr="Geliştirici 3" data-en="Developer 3">Geliştirici 4</h3>
-                <p class="contact-info">Mohamed Babker</p>
-                <p class="contact-info">bdaljlylm23@gmail.com</p>
-            </div>
-
-        
         </div>
 
         <div class="contact-message">
-            <p data-tr="Sorularınız veya önerileriniz için bizimle iletişime geçin. En kısa sürede size dönüş yapacağız." data-en="Contact us for your questions or suggestions. We will get back to you as soon as possible.">Sorularınız veya önerileriniz için bizimle iletişime geçin. En kısa sürede size dönüş yapacağız.</p>
+            <p data-tr="Form, e-posta uygulamanızda bir taslak açar. Göndermeden önce alıcıyı kontrol edin."
+               data-en="The form opens a draft in your email app. Check the recipient before sending.">
+                Form, e-posta uygulamanızda bir taslak açar. Göndermeden önce alıcıyı kontrol edin.
+            </p>
         </div>
 
         <div class="form-container">
@@ -62,31 +67,29 @@
             <form id="contactForm">
                 <div class="form-group">
                     <label class="form-label" for="name" data-tr="Ad Soyad" data-en="Full Name">Ad Soyad</label>
-                    <input type="text" class="form-input" id="name" name="name" required>
+                    <input type="text" class="form-input" id="name" name="name" autocomplete="name" maxlength="100" required>
                 </div>
 
                 <div class="form-group">
                     <label class="form-label" for="email" data-tr="E-posta" data-en="Email">E-posta</label>
-                    <input type="email" class="form-input" id="email" name="email" required>
+                    <input type="email" class="form-input" id="email" name="email" autocomplete="email" required>
                 </div>
 
                 <div class="form-group">
                     <label class="form-label" for="message" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
-                    <textarea class="form-textarea" id="message" name="message" required></textarea>
+                    <textarea class="form-textarea" id="message" name="message" rows="6" required></textarea>
                 </div>
 
                 <div class="form-group">
                     <label class="form-label" for="developer" data-tr="Geliştirici Seçin" data-en="Select Developer">Geliştirici Seçin</label>
                     <select class="form-select" id="developer" name="developer" required>
-                        <option value="">-- Geliştirici Seçin --</option>
-                        <option value="774629783aa@gmail.com">Bashar Alzuraiqi</option>
-                        <option value="774629783aa@gmail.com">Othman Faraj</option>
-                        <option value="774629783aa@gmail.com">Motaz Wali</option>
-                        <option value="774629783aa@gmail.com">Mohamed Babker</option>
+                        <option value="" data-tr="Geliştirici seçin" data-en="Select a developer">Geliştirici seçin</option>
+                        <option value="ahmedelokpy46@gmail.com">Ahmed Abdelfattah ELOKBY</option>
+                        <option value="bdaljlylm23@gmail.com">Mohamed Babker Ahmed</option>
                     </select>
                 </div>
 
-                <button type="submit" class="form-button" data-tr="Gönder" data-en="Send">Gönder</button>
+                <button type="submit" class="form-button" data-tr="E-posta taslağı aç" data-en="Open email draft">E-posta taslağı aç</button>
             </form>
         </div>
     </main>
@@ -97,26 +100,38 @@
     <script src="../js/language.js"></script>
     <script src="../js/theme.js"></script><script src="../js/shell.js"></script>
     <script>
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-            const developerEmail = document.getElementById('developer').value;
-            
-            if (!developerEmail) {
-                alert('Lütfen bir geliştirici seçin.');
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const fields = this.elements;
+            const recipient = fields.developer.value;
+            const allowed = ['ahmedelokpy46@gmail.com', 'bdaljlylm23@gmail.com'];
+            if (!allowed.includes(recipient)) {
+                fields.developer.focus();
                 return;
             }
-            
-            const subject = encodeURIComponent(name + ' - İletişim Formu');
-            const body = encodeURIComponent('Ad: ' + name + '\nE-posta: ' + email + '\n\nMesaj:\n' + message);
-            
-            window.location.href = 'mailto:' + developerEmail + '?subject=' + subject + '&body=' + body;
-            
-            this.reset();
-            alert('E-posta uygulamanız açılıyor. Gönderdiğiniz için teşekkürler!');
+
+            const english = document.querySelector('.page-header h1').textContent.trim() === 'Contact Us';
+            for (const field of [fields.name, fields.email, fields.message]) {
+                if (!field.value.trim()) {
+                    field.focus();
+                    alert(english ? 'Please complete this field.' : 'Lütfen bu alanı doldurun.');
+                    return;
+                }
+            }
+
+            const sender = fields.name.value.trim();
+            const subject = sender + (english ? ' - Contact form' : ' - İletişim formu');
+            const body = [
+                (english ? 'Name: ' : 'Ad Soyad: ') + sender,
+                (english ? 'Email: ' : 'E-posta: ') + fields.email.value.trim(),
+                '',
+                english ? 'Message:' : 'Mesaj:',
+                fields.message.value.trim()
+            ].join('\r\n');
+
+            window.location.href = 'mailto:' + recipient
+                + '?subject=' + encodeURIComponent(subject)
+                + '&body=' + encodeURIComponent(body);
         });
     </script>
 </body>
